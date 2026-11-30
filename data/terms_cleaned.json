@@ -1,259 +1,5 @@
 {
   "count": 70,
-  "cleaned_log": [
-    {
-      "id": "JC-FULL-TERM-EMC-3-6",
-      "old_label": "输入输出特性",
-      "new_label": "输入输出特性",
-      "old_aliases": [
-        "input",
-        "outputcharacteristics"
-      ],
-      "new_aliases": [
-        "input & output characteristics"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "修复 '&' 被错误拆分成独立别名 ['input', 'outputcharacteristics']"
-    },
-    {
-      "id": "JC-FULL-TERM-EMC-3-9",
-      "old_label": "分钟持续转矩30",
-      "new_label": "30 分钟持续转矩",
-      "old_aliases": [
-        "mincontinuoustorque"
-      ],
-      "new_aliases": [
-        "30 min continuous torque"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "修复数字前缀正则误将 '30' 移到词尾（原 '分钟持续转矩30'）并丢失英文 '30'"
-    },
-    {
-      "id": "JC-FULL-TERM-EMC-3-10",
-      "old_label": "分钟持续功率30",
-      "new_label": "30 分钟持续功率",
-      "old_aliases": [
-        "mincontinuouspower"
-      ],
-      "new_aliases": [
-        "30 min continuous power"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "修复数字前缀正则误将 '30' 移到词尾（原 '分钟持续功率30'）并丢失英文 '30'"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-1",
-      "old_label": "外壳",
-      "new_label": "外壳",
-      "old_aliases": [
-        "enclosure"
-      ],
-      "new_aliases": [
-        "enclosure"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复定义正文中的扫描件 OCR 错别字"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-2",
-      "old_label": "直接接触",
-      "new_label": "直接接触",
-      "old_aliases": [
-        "direct contact"
-      ],
-      "new_aliases": [
-        "direct contact"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复定义正文中的扫描件 OCR 错别字"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-3",
-      "old_label": "防护等级",
-      "new_label": "防护等级",
-      "old_aliases": [
-        "degree protection"
-      ],
-      "new_aliases": [
-        "degree of protection"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "补全英文漏词 'of'（原 'degree protection'）"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-4",
-      "old_label": "术语 3.4",
-      "new_label": "IP 代码",
-      "old_aliases": [
-        "IP code"
-      ],
-      "new_aliases": [
-        "IP code",
-        "外壳防护等级代码"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复中英混排词头识别失败导致的占位符标签（原 '术语 3.4'）"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-5",
-      "old_label": "危險部件",
-      "new_label": "危险部件",
-      "old_aliases": [
-        "hazardous part"
-      ],
-      "new_aliases": [
-        "hazardous part"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复扫描 OCR 繁体错字（原 '危險部件'）"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-8",
-      "old_label": "触及试具",
-      "new_label": "触及试具",
-      "old_aliases": [
-        "access probe"
-      ],
-      "new_aliases": [
-        "access probe"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复定义正文中的扫描件 OCR 错别字"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-9",
-      "old_label": "物体试具",
-      "new_label": "物体试具",
-      "old_aliases": [
-        "object probe"
-      ],
-      "new_aliases": [
-        "object probe"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复定义正文中的扫描件 OCR 错别字"
-    },
-    {
-      "id": "JC-FULL-TERM-IP-3-10",
-      "old_label": "开口",
-      "new_label": "外壳开口 (GB/T 4208)",
-      "old_aliases": [
-        "opening"
-      ],
-      "new_aliases": [
-        "opening (enclosure)",
-        "外壳开口"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "与 GB 11552-2009 '车窗开口' 按标准领域进行同名消歧"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-2",
-      "old_label": "车辆型式",
-      "new_label": "车辆型式",
-      "old_aliases": [
-        "vehicle type"
-      ],
-      "new_aliases": [
-        "vehicle type"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复定义正文中的扫描件 OCR 错别字"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-7",
-      "old_label": "敞蓬车",
-      "new_label": "敞篷车",
-      "old_aliases": [
-        "convertible car"
-      ],
-      "new_aliases": [
-        "convertible car"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复扫描 OCR 错字（原 '敞蓬车'）"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-8",
-      "old_label": "活",
-      "new_label": "活顶汽车",
-      "old_aliases": [
-        "vehicle with opening roof"
-      ],
-      "new_aliases": [
-        "vehicle with opening roof"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复扫描 OCR 将 '顶' 误识为 'T页' 导致的单字截断标签（原 '活'）"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-9",
-      "old_label": "折叠座椅",
-      "new_label": "折叠座椅",
-      "old_aliases": [
-        "folding",
-        "tip-up",
-        "seat"
-      ],
-      "new_aliases": [
-        "folding (tip-up) seat"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "修复括号切分产生的泛化垃圾别名（原 ['folding', 'tip-up', 'seat']）"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-11",
-      "old_label": "保护系统的型式",
-      "new_label": "保护系统的型式",
-      "old_aliases": [
-        "type",
-        "a protective system"
-      ],
-      "new_aliases": [
-        "type of a protective system"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复 OCR 将 'of' 误识为 '忒' 导致的切分垃圾别名（原 ['type', 'a protective system']）"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-13",
-      "old_label": "电动天窗",
-      "new_label": "电动天窗",
-      "old_aliases": [
-        "power-operated roof-panel systems"
-      ],
-      "new_aliases": [
-        "power-operated roof-panel systems"
-      ],
-      "definition_ocr_fixed": true,
-      "reason": "修复定义正文中的扫描件 OCR 错别字"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-15",
-      "old_label": "开口",
-      "new_label": "车窗开口 (GB 11552)",
-      "old_aliases": [
-        "opening"
-      ],
-      "new_aliases": [
-        "opening (power-operated window)",
-        "车窗开口"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "与 GB/T 4208-2017 '外壳开口' 按标准领域进行同名消歧"
-    },
-    {
-      "id": "JC-FULL-TERM-PINCH-3-16",
-      "old_label": "钥匙",
-      "new_label": "钥匙",
-      "old_aliases": [],
-      "new_aliases": [
-        "key"
-      ],
-      "definition_ocr_fixed": false,
-      "reason": "补全遗漏的英文别名 'key'（原 []）"
-    }
-  ],
   "terms": [
     {
       "id": "JC-FULL-TERM-EMC-3-1",
@@ -264,8 +10,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.1 驱动电机 drivemotor 将电能转换成机械能为车辆行驶提供驱动力的电气装置,该装置也具备机械能转化成电能的功能。 [来源:GB/T19596—2017,定义3.2.1.1.2.1,有修改]",
-      "source_record_id": "JC-FULL-C-EMC-3-1",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-1"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-2",
@@ -276,8 +21,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.2 驱动电机控制器 drivemotorcontroller 控制动力电源与驱动电机之间能量传输的装置。 注:由控制信号接口电路、驱动电机控制电路、驱动电路、功率电子模块等组成。 [来源:GB/T19596—2017,定义3.2.1.2,有修改]",
-      "source_record_id": "JC-FULL-C-EMC-3-2",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-2"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-3",
@@ -288,8 +32,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.3 驱动电机系统 drivemotorsystem 安装在电动汽车上,为车辆行驶提供驱动力、实现机械能与电能间相互转化的系统。 注:包括驱动电机、驱动电机控制器及它们工作必需的辅助装置,辅助装置包含与驱动电机集成于一体的变速装置。 [来源:GB/T19596—2017,定义3.1.2.1.10,有修改]",
-      "source_record_id": "JC-FULL-C-EMC-3-3",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-3"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-3-1",
@@ -300,8 +43,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.3.1 集成式驱动电机系统 integrateddrivemotorsystem 驱动电机、驱动电机控制器及它们工作必需的辅助装置的组合,集成于一体的驱动电机系统。",
-      "source_record_id": "JC-FULL-C-EMC-3-3-1",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-3-1"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-3-2",
@@ -312,8 +54,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.3.2 分体式驱动电机系统 splitdrivemotorsystem 驱动电机和驱动电机控制器未集成于一体的驱动电机系统。",
-      "source_record_id": "JC-FULL-C-EMC-3-3-2",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-3-2"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-4",
@@ -324,8 +65,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.4 直流母线电压DCbusvoltage 驱动电机系统的直流高压动力端电压。",
-      "source_record_id": "JC-FULL-C-EMC-3-4",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-4"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-5",
@@ -336,8 +76,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.5 额定电压 ratedvoltage 直流母线的标称电压值。",
-      "source_record_id": "JC-FULL-C-EMC-3-5",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-5"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-6",
@@ -348,8 +87,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.6 输入输出特性 input&outputcharacteristics 表征驱动电机、驱动电机控制器或驱动电机系统的转矩、转速、功率、效率、电压、电流等参数间的关系。",
-      "source_record_id": "JC-FULL-C-EMC-3-6",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-EMC-3-6"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-7",
@@ -360,8 +98,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.7 持续转矩 continuoustorque 在规定的条件下,驱动电机系统能够长时间持续工作的最大机械转矩。",
-      "source_record_id": "JC-FULL-C-EMC-3-7",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-7"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-8",
@@ -372,8 +109,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.8 持续功率 continuouspower 在规定的条件下,驱动电机系统能够长时间持续工作的最大机械功率。",
-      "source_record_id": "JC-FULL-C-EMC-3-8",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-8"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-9",
@@ -384,8 +120,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.9 30分钟持续转矩30mincontinuoustorque 在规定的条件下,驱动电机系统能够30 min持续工作的最大机械转矩。",
-      "source_record_id": "JC-FULL-C-EMC-3-9",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-EMC-3-9"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-10",
@@ -396,8 +131,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.10 30分钟持续功率30mincontinuouspower 在规定的条件下,驱动电机系统能够30 min持续工作的最大机械功率。",
-      "source_record_id": "JC-FULL-C-EMC-3-10",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-EMC-3-10"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-11",
@@ -408,8 +142,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.11 额定转速 ratedspeed 驱动电机系统能够输出持续转矩对应的最高转速。",
-      "source_record_id": "JC-FULL-C-EMC-3-11",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-11"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-12",
@@ -420,8 +153,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.12 最高工作转速 maximum workingspeed 驱动电机系统在规定的条件下所能达到的最高转速。",
-      "source_record_id": "JC-FULL-C-EMC-3-12",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-12"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-13",
@@ -432,8 +164,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.13 转速控制精度 speedcontrolaccuracy 转速实际值与转速期望值的最大稳态偏差,或转速实际值与转速期望值的最大稳态偏差占转速期望值的百分比。",
-      "source_record_id": "JC-FULL-C-EMC-3-13",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-13"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-14",
@@ -444,8 +175,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.14 转矩控制精度 torquecontrolaccuracy 转矩实际值与转矩期望值的最大稳态偏差,或转矩实际值与转矩期望值的最大稳态偏差占转矩期望值的百分比。",
-      "source_record_id": "JC-FULL-C-EMC-3-14",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-14"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-15",
@@ -456,8 +186,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.15 主动放电 activedischarge 当被切断直流母线端电源后,驱动电机控制器主动启动放电机制,其直流母线电容快速放电的过程。",
-      "source_record_id": "JC-FULL-C-EMC-3-15",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-15"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-16",
@@ -468,8 +197,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.16 被动放电 passivedischarge 当被切断直流母线端电源后,驱动电机控制器不主动启动放电机制,其直流母线电容放电的过程。",
-      "source_record_id": "JC-FULL-C-EMC-3-16",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-16"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-17",
@@ -480,8 +208,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.17 驱动电机系统效率 drivemotorsystemefficiency 驱动电机系统的输出功率与输入功率的百分比。 [来源:GB/T19596—2017,定义3.2.5.21,有修改]",
-      "source_record_id": "JC-FULL-C-EMC-3-17",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-17"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-18",
@@ -492,8 +219,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.18 驱动电机控制器工作电流 drivemotorcontrollercurrent 驱动电机控制器正常工作时,其与驱动电机各相连接的各动力线上的电流。",
-      "source_record_id": "JC-FULL-C-EMC-3-18",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-18"
     },
     {
       "id": "JC-FULL-TERM-EMC-3-19",
@@ -504,8 +230,7 @@
       "mapped_class_id": "Concept",
       "domain": "EMC",
       "definition": "3.19 驱动电机控制器最大工作电流 drivemotorcontrollermaximumcurrent 能达到并能承受的驱动电机控制器工作电流最大值。",
-      "source_record_id": "JC-FULL-C-EMC-3-19",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-EMC-3-19"
     },
     {
       "id": "JC-FULL-TERM-TOX-3-1",
@@ -516,8 +241,7 @@
       "mapped_class_id": "Concept",
       "domain": "TOX",
       "definition": "3.1 均质材料 homogeneousmaterials 零件或组件用机械方法(如拧开、切割、碾压、刮削、研磨等)无法被进一步拆分且各部分组成为相同的材料。",
-      "source_record_id": "JC-FULL-C-TOX-3-1",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-TOX-3-1"
     },
     {
       "id": "JC-FULL-TERM-IP-3-1",
@@ -528,8 +252,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "外壳 enclosure 能防止设备受到某些外部影响并在各个方向防止直接接触的设备部件 ． 注 ： 本条定义来自现行国际电工词汇 （ IEV ） ， 在本标准的范围内作如下解释 ； 1) 外壳提供人或畜接近壳内危险部件的防护。 2 ） 防止或限制本标准规定的试具进入的隔板、形成孔洞或其他开口的部件 ， 不论是附在外壳上的还是包覆设备的 ， 都算作外壳的一部分 ， 不使用钥匙或工具就能移除的部件除外。 [IEC 826-03-12]",
-      "source_record_id": "JC-FULL-C-IP-3-1",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-1"
     },
     {
       "id": "JC-FULL-TERM-IP-3-2",
@@ -540,8 +263,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "直接接触 direct contact 人或畜与带电部分的接触 ， 注 ： 根据IEV定义给出的信息 ． 本标准中 “ 直接接触 ” 被 “ 接近危险部件 ” 取代 ． [IEC 826-03-05]",
-      "source_record_id": "JC-FULL-C-IP-3-2",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-2"
     },
     {
       "id": "JC-FULL-TERM-IP-3-3",
@@ -552,8 +274,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "防护等级 degree protection 按标准规定的检验方法 ， 确定外壳对人接近危险部件、防止固体异物进入或水进入所提供的保护程度。",
-      "source_record_id": "JC-FULL-C-IP-3-3",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-3"
     },
     {
       "id": "JC-FULL-TERM-IP-3-4",
@@ -565,8 +286,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "IP代码IP code 表明外壳对人接近危险部件、防止固体异物或水进入的防护等级 ， 并且给出与这些防护有关的附加信息的代码系统。",
-      "source_record_id": "JC-FULL-C-IP-3-4",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-4"
     },
     {
       "id": "JC-FULL-TERM-IP-3-5",
@@ -577,8 +297,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "3 ． 5 危险部件 hazardous part 接近或接触时有危险的部件。",
-      "source_record_id": "JC-FULL-C-IP-3-5",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-5"
     },
     {
       "id": "JC-FULL-TERM-IP-3-5-1",
@@ -589,8 +308,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "3 ， 5 ， 1 危险带电部分 hazardous live part 在某些条件下能造成伤害性电击的带电部分。 [IEC 60050一195 ， 定义195一06一05 ]",
-      "source_record_id": "JC-FULL-C-IP-3-5-1",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-IP-3-5-1"
     },
     {
       "id": "JC-FULL-TERM-IP-3-5-2",
@@ -601,8 +319,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "3 ． 5 ． 2 危险机械部件 hazardous mechanical part 接触会有危险的运动部件 · 光滑旋转轴除外 ，",
-      "source_record_id": "JC-FULL-C-IP-3-5-2",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-IP-3-5-2"
     },
     {
       "id": "JC-FULL-TERM-IP-3-6",
@@ -613,8 +330,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "外壳对接近危险部件的防护 protection provided by an enclosure against access to hazardous parts 外壳对人体 ： 一一一接触危险的低压带电部件的防护 ； ． 一一接触危险的机械部件的防护 ; 一一一在外壳内没有足够空间情况下防止接近危险高压带电部件。 注 ： 这种防护可借助于 ： 外壳本身 ； 一一作为外壳一部分的隔板或借助于壳内距离来达到。",
-      "source_record_id": "JC-FULL-C-IP-3-6",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-IP-3-6"
     },
     {
       "id": "JC-FULL-TERM-IP-3-7",
@@ -625,8 +341,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "防止接近危险部件的足够间隙 adequate clearance for protection against access to hazardous parts 防止触及试具接触或接近危险部件的距离 “ GB/T 4208一20 17/IEC 60529 ： 2013",
-      "source_record_id": "JC-FULL-C-IP-3-7",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-IP-3-7"
     },
     {
       "id": "JC-FULL-TERM-IP-3-8",
@@ -637,8 +352,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "触及试具 access probe 能方便地模仿人体的一部分或模仿工具或类似物 ， 由人手持来检验距离危险部件是否有足够间隙的检验工具。",
-      "source_record_id": "JC-FULL-C-IP-3-8",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-8"
     },
     {
       "id": "JC-FULL-TERM-IP-3-9",
@@ -649,8 +363,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "3 ． 9 物体试具 object probe 模仿固体异物检验其进入外壳的可能性的检验工具。",
-      "source_record_id": "JC-FULL-C-IP-3-9",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-9"
     },
     {
       "id": "JC-FULL-TERM-IP-3-10",
@@ -662,8 +375,7 @@
       "mapped_class_id": "Concept",
       "domain": "IP",
       "definition": "3 ． 10 开口 opening 外壳本身存在的或通过试具施加规定的外力后形成的孔洞或缝隙。",
-      "source_record_id": "JC-FULL-C-IP-3-10",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-IP-3-10"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-1",
@@ -674,8 +386,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "内部构件 interior fittings 除内后视镜以外的乘员舱内部零件 ， 还涉及操纵件的布置、顶盖或活动顶盖、座椅靠背和座椅后部零件 ， 以及车窗、天窗和隔断系统的电操作。",
-      "source_record_id": "JC-FULL-C-PINCH-3-1",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-1"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-2",
@@ -686,8 +397,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "车辆型式 vehicle type 就乘员舱内部构件而言 ， 在下列主要方面没有差异的M1类车辆 ： 一一乘员舱的轮廓和构成材料 ； 一 ． ． 一 ． 操纵件的布置 ； 一一保护系统的性能 [ 如果制造商选择按照附录B （ 动态评价 ） 来确定头部碰撞区内的基准区 ] 。 与已认证的系统或车型相比 ， 如果待认证车型能为乘员提供相同或更好的保护 ， 则仅保护系统性能不同的车型仍属于同一车型。",
-      "source_record_id": "JC-FULL-C-PINCH-3-2",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-2"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-3",
@@ -698,8 +408,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "基准区 reference zone 除去下列区域的头部碰撞区 ， 按照附录C或者附录B( 由制造商选择 ） 来确定 （ 见附录D对3 ． 3的注方向盘外缘再加127 mm的环带水平向前投影的区域 ， 下边界是与方向盘下缘相切的水平面 （ 方向盘处于直线行驶位置 ） ； 上述规定的区域边缘与最近的汽车侧壁之间的仪表板表面部分 ， 下边界是与方向盘下缘相切的水平面 ； 前风窗两侧的支柱。 GB 11552一2009",
-      "source_record_id": "JC-FULL-C-PINCH-3-3",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-3"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-4",
@@ -710,8 +419,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "仪表板上下分界线 level of the instrument panel 由仪表板垂直切线的切点所确定的线 （ 见附录D对3 ， 4的注解 ） 。",
-      "source_record_id": "JC-FULL-C-PINCH-3-4",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-4"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-5",
@@ -722,8 +430,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "顶盖 roof 汽车顶部由前风窗上缘与后窗上缘和两侧围上框架所围成的部分 （ 见附录D对3 ， 5的注解 ） 。",
-      "source_record_id": "JC-FULL-C-PINCH-3-5",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-5"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-6",
@@ -734,8 +441,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "腰线 belt line 由车辆侧窗下缘形成的一条线。",
-      "source_record_id": "JC-FULL-C-PINCH-3-6",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-6"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-7",
@@ -746,8 +452,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "敞篷车 convertible car 除前风窗支柱、滚翻保护支架和 / 或座椅安全带固定点外 ， 腰线以上车身结构无刚性零件的车辆 （ 见附录D对3 ， 5及3 ， 7的注解 ） 。",
-      "source_record_id": "JC-FULL-C-PINCH-3-7",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-7"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-8",
@@ -758,8 +463,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "活顶汽车 vehicle with opening roof 相对于腰线以上车辆结构件 ， 顶盖或其一部分能向后折叠、打开或滑动的车辆〈见附录D对3 ， 5的注解 ） 。",
-      "source_record_id": "JC-FULL-C-PINCH-3-8",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-8"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-9",
@@ -770,8 +474,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "折叠座椅 folding （ tip-up) seat 临时使用的辅助座椅 ， 在通常情况下是折叠的。",
-      "source_record_id": "JC-FULL-C-PINCH-3-9",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-9"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-10",
@@ -782,8 +485,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 10 保护系统 protective system 用于约束乘员的内部构件和装置。",
-      "source_record_id": "JC-FULL-C-PINCH-3-10",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-10"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-11",
@@ -794,8 +496,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "保护系统的型式 type of a protective system 在下列主要方面没有差异的一类保护装置 ： 技术特征 ； 几何参数 ； 构成材料。",
-      "source_record_id": "JC-FULL-C-PINCH-3-11",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-11"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-12",
@@ -806,8 +507,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 12 电动车窗 power-operated windows 靠车辆电源来关闭的车窗。",
-      "source_record_id": "JC-FULL-C-PINCH-3-12",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-12"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-13",
@@ -818,8 +518,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 13 电动天窗 power-operated roof-panel systems 车顶可活动的盖板 ， 靠车辆电源来关闭 ， 可作滑动和 / 或角度开启。不包括敞篷顶盖系统。",
-      "source_record_id": "JC-FULL-C-PINCH-3-13",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-13"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-14",
@@ -830,8 +529,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "电动隔断系统 power-operated partition systems 将乘用车乘员舱分隔成至少两个区域的系统 ， 靠车辆电源来关闭。",
-      "source_record_id": "JC-FULL-C-PINCH-3-14",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-14"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-15",
@@ -843,8 +541,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ， 15 开口 opening 从车辆内部或乘员舱后部 （ 对隔断系统 ） 观察时 ， 电动车窗 / 隔断系统 / 天窗的上边缘或开启边 （ 取决于关闭方向 ） 与形成车窗 / 隔断系统 / 天窗边界的车辆结构之间的最大无障碍空隙。 为测量开口 ， 将一个柱形试验棒从车内伸到车外 （ 不要用力 ） ， 或者 ， 必要时 ， 从乘员舱后部开始 ， 正 GB 1 1552一2009 常情况下 ， 垂直于车窗、天窗或隔断系统的边框 ， 并垂直于关闭方向 ， 如附录E图E. 1所示。",
-      "source_record_id": "JC-FULL-C-PINCH-3-15",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-15"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-16",
@@ -855,8 +552,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ， 16 钥匙 key 点火钥匙或电源钥匙的统称。",
-      "source_record_id": "JC-FULL-C-PINCH-3-16",
-      "was_ocr_fixed": true
+      "source_record_id": "JC-FULL-C-PINCH-3-16"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-16-1",
@@ -867,8 +563,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 16 · 1 点火钥匙 ignition key 控制汽车发动机或电机运转所需电源的装置。本定义也包括非机械装置。",
-      "source_record_id": "JC-FULL-C-PINCH-3-16-1",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-16-1"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-16-2",
@@ -879,8 +574,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 16 · 2 电源钥匙 power key 允许向汽车电力系统提供电源的装置。电源钥匙也可能是点火钥匙。本定义也包括非机械装置。",
-      "source_record_id": "JC-FULL-C-PINCH-3-16-2",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-16-2"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-17",
@@ -891,8 +585,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 17 气囊 airbag 辅助汽车安全带和约束系统的装置 ， 也就是 ， 如果发生影响车辆结构的严重碰撞 ， 自动展开柔韧结构 ， 通过压缩内部容纳的气体 ， 以限制车辆乘员一个或多个部位与乘员舱内部剧烈碰撞的系统。",
-      "source_record_id": "JC-FULL-C-PINCH-3-17",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-17"
     },
     {
       "id": "JC-FULL-TERM-PINCH-3-18",
@@ -903,8 +596,7 @@
       "mapped_class_id": "Concept",
       "domain": "PINCH",
       "definition": "3 ． 18 尖棱 sharp edge 曲率半径小于2 ． 5 mm的刚性材料的棱边 ， 出高度小于3 ． 2 mm的除外 （ 按照附录F的F. 1描述的程序从面板测量 ） 。对于凸出高度小于3 ． 2 mm的情况 ， 只要凸出高度不大于其宽度的一半 ， 并且其边缘是圆钝的 ， 该最小曲率半径要求不适用 （ 见附录D对3 ． 18的注解 ） 。",
-      "source_record_id": "JC-FULL-C-PINCH-3-18",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-PINCH-3-18"
     },
     {
       "id": "JC-FULL-TERM-DRB-gearbox",
@@ -915,8 +607,7 @@
       "mapped_class_id": "Assembly",
       "domain": "DRB",
       "definition": "用蜗轮蜗杆实现传动和减速的半成品总成。",
-      "source_record_id": "JC-FULL-C-DRB-W0163",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0163"
     },
     {
       "id": "JC-FULL-TERM-DRB-worm",
@@ -925,8 +616,7 @@
       "mapped_class_id": "Gear",
       "domain": "DRB",
       "definition": "蜗杆主动传动并与蜗轮啮合，导程角影响自锁与效率。",
-      "source_record_id": "JC-FULL-C-DRB-W0335",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0335"
     },
     {
       "id": "JC-FULL-TERM-DRB-wheel",
@@ -937,8 +627,7 @@
       "mapped_class_id": "Gear",
       "domain": "DRB",
       "definition": "在手册指定系列及结构中，与蜗杆啮合的从动件。两词等同限于手册相应结构。",
-      "source_record_id": "JC-FULL-C-DRB-W0370",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0370"
     },
     {
       "id": "JC-FULL-TERM-DRB-module",
@@ -949,8 +638,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "描述齿轮尺寸/齿距特性的参数，手册要求啮合副模数相等。",
-      "source_record_id": "JC-FULL-C-DRB-W0338",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0338"
     },
     {
       "id": "JC-FULL-TERM-DRB-lead-angle",
@@ -961,8 +649,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "蜗杆分度圆柱螺旋线切线与蜗杆端面所成的角。",
-      "source_record_id": "JC-FULL-C-DRB-W0339",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0339"
     },
     {
       "id": "JC-FULL-TERM-DRB-pressure-angle",
@@ -973,8 +660,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "判断机构传力的齿形角参数。",
-      "source_record_id": "JC-FULL-C-DRB-W0342",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0342"
     },
     {
       "id": "JC-FULL-TERM-DRB-ratio",
@@ -985,8 +671,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "蜗轮齿数 Z2 与蜗杆齿数 Z1 的比值。",
-      "source_record_id": "JC-FULL-C-DRB-W0341",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0341"
     },
     {
       "id": "JC-FULL-TERM-DRB-reverse",
@@ -997,8 +682,7 @@
       "mapped_class_id": "FunctionalRole",
       "domain": "DRB",
       "definition": "反转效率小于 0% 时实现的防反向驱动行为。",
-      "source_record_id": "JC-FULL-C-DRB-W0355",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0355"
     },
     {
       "id": "JC-FULL-TERM-DRB-addendum",
@@ -1007,8 +691,7 @@
       "mapped_class_id": "FeatureConcept",
       "domain": "DRB",
       "definition": "有载啮合时用于改善噪声的齿顶修形措施，过度修形会引入风险。",
-      "source_record_id": "JC-FULL-C-DRB-W0374",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0374"
     },
     {
       "id": "JC-FULL-TERM-DRB-pre-stretch",
@@ -1019,8 +702,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "用于选择密封件预拉伸范围的比例参数。",
-      "source_record_id": "JC-FULL-C-DRB-W0522",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0522"
     },
     {
       "id": "JC-FULL-TERM-DRB-compression",
@@ -1031,8 +713,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "装配挤压后的压缩比例，按原图的密封工况和截面直径查上下限。",
-      "source_record_id": "JC-FULL-C-DRB-W0539",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0539"
     },
     {
       "id": "JC-FULL-TERM-DRB-nlgi",
@@ -1043,8 +724,7 @@
       "mapped_class_id": "MaterialSpecification",
       "domain": "DRB",
       "definition": "按润滑脂锥入度划分的九档稠度等级。",
-      "source_record_id": "JC-FULL-C-DRB-W0547",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0547"
     },
     {
       "id": "JC-FULL-TERM-DRB-penetration",
@@ -1053,8 +733,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "在规定负荷、温度和时长下锥体落入样品的深度。",
-      "source_record_id": "JC-FULL-C-DRB-W0548",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0548"
     },
     {
       "id": "JC-FULL-TERM-DRB-drop-point",
@@ -1063,8 +742,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "在规定条件下用以表征润滑脂流动状态变化的温度。",
-      "source_record_id": "JC-FULL-C-DRB-W0581",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0581"
     },
     {
       "id": "JC-FULL-TERM-DRB-oil-separation",
@@ -1075,8 +753,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "静态条件润滑脂分油量控制指标。",
-      "source_record_id": "JC-FULL-C-DRB-W0587",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0587"
     },
     {
       "id": "JC-FULL-TERM-DRB-flow-pressure",
@@ -1085,8 +762,7 @@
       "mapped_class_id": "QuantityKind",
       "domain": "DRB",
       "definition": "表征润滑脂屈服剪应力的指标。",
-      "source_record_id": "JC-FULL-C-DRB-W0603",
-      "was_ocr_fixed": false
+      "source_record_id": "JC-FULL-C-DRB-W0603"
     }
   ]
 }

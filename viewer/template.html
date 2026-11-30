@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>精成电机研发设计评审知识图谱 · V2 统一优化版</title>
+<title>精成电机研发设计评审知识图谱</title>
 <script src="./vis-network.min.js"></script>
 <style>
   :root {
@@ -14,8 +14,7 @@
     --muted: #6b6b66;
     --border: #e3e2dd;
     --accent: #2f5fa7;
-    --accent-soft: rgba(47, 95, 167, 0.10);
-    /* 6 Semantic Layer Colors (inspired by linear-algebra-kg muted palette) */
+    /* 6 Semantic Layer Colors */
     --layer-project: #2f5fa7;
     --layer-standard: #8a5cc2;
     --layer-product: #3a9a6b;
@@ -23,10 +22,10 @@
     --layer-spec: #b07d1a;
     --layer-quality: #c8553d;
     /* Edge Origin Colors */
-    --orig-baseline: #9a9a94;
-    --orig-repaired: #e07b00;
+    --orig-fact: #9a9a94;
+    --orig-ontology: #e07b00;
     --orig-inferred: #1f8f8a;
-    --orig-enriched: #7e57c2;
+    --orig-extracted: #7e57c2;
     --shadow: 0 4px 18px rgba(24, 24, 20, 0.08);
   }
   :root[data-theme="dark"] {
@@ -37,11 +36,10 @@
     --muted: #a2a19b;
     --border: #34332f;
     --accent: #8fb3ef;
-    --accent-soft: rgba(143, 179, 239, 0.15);
-    --orig-baseline: #787770;
-    --orig-repaired: #f39c38;
+    --orig-fact: #787770;
+    --orig-ontology: #f39c38;
     --orig-inferred: #3ec6be;
-    --orig-enriched: #a78bfa;
+    --orig-extracted: #a78bfa;
     --shadow: 0 6px 24px rgba(0, 0, 0, 0.42);
   }
   * { box-sizing: border-box; }
@@ -79,8 +77,6 @@
     padding: 7px 8px;
   }
   .kpi .val { font-size: 15px; font-weight: 700; color: var(--text); }
-  .kpi .val.good { color: #2f8a5b; }
-  :root[data-theme="dark"] .kpi .val.good { color: #5cd193; }
   .kpi .lbl { font-size: 10.5px; color: var(--muted); margin-top: 1px; }
   .search-wrap { position: relative; }
   input[type=search] {
@@ -127,10 +123,9 @@
   }
   #net { width: 100%; height: 100%; transition: width 0.22s ease; }
   .stage.insp-open #net { width: calc(100% - 376px); }
-  .stage.insp-open .status-banner { max-width: calc(100% - 408px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .topbar {
-    position: absolute; top: 14px; left: 16px; right: 16px;
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    position: absolute; top: 14px; right: 16px;
+    display: flex; align-items: center; justify-content: flex-end; gap: 8px;
     pointer-events: none; z-index: 6; flex-wrap: wrap;
   }
   .bar-group {
@@ -153,10 +148,9 @@
   .btn.active { background: var(--accent); color: #fff; }
   .btn.outline { border-color: var(--border); background: var(--panel); }
   .btn.outline:hover { border-color: var(--accent); color: var(--accent); }
-  .btn.warn { background: rgba(224, 123, 0, 0.12); color: #b86200; border-color: rgba(224, 123, 0, 0.35); }
-  :root[data-theme="dark"] .btn.warn { color: #f3a84f; }
   .status-banner {
     position: absolute; bottom: 14px; left: 16px;
+    max-width: calc(100% - 32px);
     background: color-mix(in srgb, var(--panel) 92%, transparent);
     backdrop-filter: blur(8px);
     border: 1px solid var(--border);
@@ -165,7 +159,9 @@
     font-size: 12px; color: var(--muted);
     box-shadow: var(--shadow); z-index: 5;
     display: flex; align-items: center; gap: 10px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
+  .stage.insp-open .status-banner { max-width: calc(100% - 408px); }
   .status-banner strong { color: var(--text); }
   /* Right Inspector Drawer */
   .inspector {
@@ -201,14 +197,12 @@
     font-size: 10.5px; padding: 1px 6px; border-radius: 4px;
     border: 1px solid var(--border); background: var(--panel-soft); color: var(--text);
   }
-  .badge.orphan-fix { background: rgba(200, 85, 61, 0.12); color: #b83d25; border-color: rgba(200, 85, 61, 0.35); }
-  .badge.orig-repaired { background: rgba(224, 123, 0, 0.12); color: #b36000; border-color: rgba(224, 123, 0, 0.32); }
+  .badge.orig-ontology { background: rgba(224, 123, 0, 0.12); color: #b36000; border-color: rgba(224, 123, 0, 0.32); }
   .badge.orig-inferred { background: rgba(31, 143, 138, 0.12); color: #16736f; border-color: rgba(31, 143, 138, 0.35); }
-  .badge.orig-enriched { background: rgba(126, 87, 194, 0.12); color: #613ca6; border-color: rgba(126, 87, 194, 0.35); }
-  :root[data-theme="dark"] .badge.orphan-fix { color: #f28a74; }
-  :root[data-theme="dark"] .badge.orig-repaired { color: #f6b25e; }
+  .badge.orig-extracted { background: rgba(126, 87, 194, 0.12); color: #613ca6; border-color: rgba(126, 87, 194, 0.35); }
+  :root[data-theme="dark"] .badge.orig-ontology { color: #f6b25e; }
   :root[data-theme="dark"] .badge.orig-inferred { color: #5de0d9; }
-  :root[data-theme="dark"] .badge.orig-enriched { color: #c4b5fd; }
+  :root[data-theme="dark"] .badge.orig-extracted { color: #c4b5fd; }
   .insp-actions { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
   .kv-table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 12px; }
   .kv-table td { padding: 4px 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -229,32 +223,6 @@
   }
   .ev-box .ev-src { font-weight: 600; color: var(--text); margin-bottom: 2px; }
   .ev-box .ev-q { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
-  /* Audit & Cleaning Modal */
-  .modal-backdrop {
-    position: fixed; inset: 0; background: rgba(15, 15, 12, 0.45);
-    backdrop-filter: blur(3px); z-index: 20;
-    display: none; align-items: center; justify-content: center; padding: 24px;
-  }
-  .modal-backdrop.open { display: flex; }
-  .modal {
-    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
-    box-shadow: var(--shadow); width: 960px; max-width: 100%; max-height: 86vh;
-    display: flex; flex-direction: column; overflow: hidden;
-  }
-  .modal-head {
-    padding: 14px 18px; border-bottom: 1px solid var(--border);
-    display: flex; align-items: center; justify-content: space-between;
-  }
-  .modal-tabs { display: flex; gap: 6px; padding: 10px 18px; border-bottom: 1px solid var(--border); background: var(--panel-soft); }
-  .modal-body { padding: 16px 18px; overflow-y: auto; font-size: 13px; }
-  table.audit { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  table.audit th, table.audit td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
-  table.audit th { background: var(--panel-soft); color: var(--muted); font-weight: 600; position: sticky; top: 0; }
-  .pass-pill { color: #1b7a46; background: rgba(58, 154, 107, 0.14); padding: 2px 8px; border-radius: 99px; font-weight: 600; font-size: 11px; white-space: nowrap; display: inline-block; }
-  .na-pill { color: #2f5fa7; background: rgba(47, 95, 167, 0.14); padding: 2px 8px; border-radius: 99px; font-weight: 600; font-size: 11px; white-space: nowrap; display: inline-block; }
-  .unk-pill { color: #b86200; background: rgba(224, 123, 0, 0.14); padding: 2px 8px; border-radius: 99px; font-weight: 600; font-size: 11px; white-space: nowrap; display: inline-block; }
-  .del-txt { color: #c8553d; text-decoration: line-through; }
-  .add-txt { color: #267d53; font-weight: 600; }
   @media (max-width: 860px) {
     .app { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
     aside.sidebar { max-height: 36vh; border-right: 0; border-bottom: 1px solid var(--border); }
@@ -267,13 +235,13 @@
   <aside class="sidebar">
     <div class="brand">
       <h1>精成电机研发设计评审知识图谱</h1>
-      <div class="sub" id="subtitle">V2 统一优化版 · 本体零断链 + 规则推理 + OCR清洗</div>
+      <div class="sub">工程本体 · 零件变体 · 规则推理 · 历史失效 FMEA 闭环</div>
     </div>
 
     <div class="kpi-grid">
-      <div class="kpi"><div class="val" id="kpi-nodes">—</div><div class="lbl">统一实体</div></div>
-      <div class="kpi"><div class="val" id="kpi-edges">—</div><div class="lbl">带证关系边</div></div>
-      <div class="kpi"><div class="val good" id="kpi-orphans">20 → 0</div><div class="lbl">孤立断链修复</div></div>
+      <div class="kpi"><div class="val" id="kpi-nodes">—</div><div class="lbl">实体总数</div></div>
+      <div class="kpi"><div class="val" id="kpi-edges">—</div><div class="lbl">关系三元组</div></div>
+      <div class="kpi"><div class="val" id="kpi-terms">—</div><div class="lbl">领域术语</div></div>
     </div>
 
     <div class="search-wrap">
@@ -287,7 +255,7 @@
     </div>
 
     <div>
-      <div class="section-head"><h2>边来源（V1 → V2 演进）</h2></div>
+      <div class="section-head"><h2>三元组来源</h2></div>
       <div class="filter-list" id="origin-filters"></div>
     </div>
 
@@ -310,16 +278,11 @@
 
   <main class="stage">
     <div class="topbar">
-      <div class="bar-group" id="view-mode-group">
-        <button class="btn active" data-mode="core">工程核心图谱</button>
-        <button class="btn" data-mode="diff">V1断链修复对比</button>
-        <button class="btn" data-mode="full">含术语全图 (+70术语)</button>
-      </div>
       <div class="bar-group">
         <button class="btn outline" id="btn-star" title="将当前选中节点以一跳星形邻域居中展示">★ 一跳星形聚焦</button>
         <button class="btn outline" id="btn-labels">边标签：自动</button>
         <button class="btn outline" id="btn-fit">适应视野</button>
-        <button class="btn warn" id="btn-audit">优化对比 &amp; 清洗报告</button>
+        <button class="btn outline" id="btn-reset">重置全图</button>
         <button class="btn outline" id="btn-theme" title="切换浅色/深色主题">◐ 主题</button>
       </div>
     </div>
@@ -328,7 +291,7 @@
 
     <div class="status-banner" id="status-banner">
       <span>当前画布：<strong id="shown-count">—</strong></span>
-      <span>提示：点击节点查看属性、关系与 PBC 证据溯源；双击节点一键进入一跳星形邻域</span>
+      <span>提示：点击节点查看工程属性与 PBC 证据溯源；双击节点进入一跳星形邻域</span>
     </div>
 
     <section class="inspector" id="inspector">
@@ -344,35 +307,19 @@
   </main>
 </div>
 
-<div class="modal-backdrop" id="audit-modal">
-  <div class="modal">
-    <div class="modal-head">
-      <strong style="font-size:15px;">知识图谱 V1 → V2 优化审计与自动推理报告</strong>
-      <button class="close-btn" id="modal-close">×</button>
-    </div>
-    <div class="modal-tabs" id="modal-tabs">
-      <button class="btn active" data-tab="compare">V1 vs V2 本体指标对比</button>
-      <button class="btn" data-tab="inference">本体图模式推理结果</button>
-      <button class="btn" data-tab="ocr">术语 OCR 清洗明细（19 项）</button>
-    </div>
-    <div class="modal-body" id="modal-body"></div>
-  </div>
-</div>
-
 <script>
 const KG = /*__KG_DATA__*/null;
 
-// Build fast lookup maps
 const CLASS_MAP = Object.fromEntries(KG.tbox.classes.map(c => [c.id, c]));
 const REL_MAP = Object.fromEntries(KG.tbox.relations.map(r => [r.id, r]));
 const ENTITY_MAP = Object.fromEntries(KG.entities.map(e => [e.id, e]));
 const LAYERS = KG.tbox.layers;
 
 const ORIGIN_META = {
-  baseline: { label: "基线保留 (V1 已有)", short: "基线", colorVar: "--orig-baseline", dashed: false },
-  repaired: { label: "V2 断链修复补边", short: "断链修复", colorVar: "--orig-repaired", dashed: false },
-  inferred: { label: "V2 本体规则推理", short: "规则推理", colorVar: "--orig-inferred", dashed: true },
-  enriched: { label: "V2 图纸/变体/失效补全", short: "V2补全", colorVar: "--orig-enriched", dashed: false },
+  fact: { label: "已核定工程事实", short: "工程事实", colorVar: "--orig-fact", dashed: false },
+  ontology: { label: "本体结构关系", short: "本体关系", colorVar: "--orig-ontology", dashed: false },
+  inferred: { label: "图模式规则推理", short: "规则推理", colorVar: "--orig-inferred", dashed: true },
+  extracted: { label: "图纸/变体/失效抽取", short: "图纸抽取", colorVar: "--orig-extracted", dashed: false },
 };
 
 const RELCAT_META = {
@@ -387,38 +334,36 @@ const RELCAT_META = {
 };
 
 const PRESETS = [
-  { id: "all", label: "全部核心", focus: null, hops: 0 },
-  { id: "v28_nbr", label: "V28 密封圈 NBR 推理闭环", focus: "JC-R-SEAL-NBR", hops: 2 },
-  { id: "seal_ra", label: "斜齿轮 Ø27 动态密封缺证链", focus: "JC-FEAT-GEAR-PHI27", hops: 2 },
-  { id: "housing", label: "V28 大壳双变体与防误报", focus: "JC-PARTREV-HOUSING", hops: 2 },
-  { id: "fmea", label: "EPDM/异音失效 FMEA 闭环", focus: "JC-PART-BUFFER", hops: 2 },
+  { id: "all", label: "全部图谱", focus: null, hops: 0 },
+  { id: "v28_nbr", label: "V28 密封圈 NBR 推理", focus: "JC-R-SEAL-NBR", hops: 2 },
+  { id: "seal_ra", label: "斜齿轮 Ø27 动态密封面", focus: "JC-FEAT-GEAR-PHI27", hops: 2 },
+  { id: "housing", label: "V28 大壳双变体与工艺", focus: "JC-PARTREV-HOUSING", hops: 2 },
+  { id: "fmea", label: "历史失效 FMEA 闭环", focus: "JC-PART-BUFFER", hops: 2 },
   { id: "v28_bom", label: "V28 减速箱 BOM 与材料", focus: "JC-ASM-GEARBOX-V28", hops: 2 },
-  { id: "standards", label: "4 大国标与 DRB 治理", focus: "JC-PROJ-POC", hops: 2 },
+  { id: "standards", label: "4 大国标与 DRB 体系", focus: "JC-PROJ-POC", hops: 2 },
 ];
 
 const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
 const state = {
-  mode: "core", // core | diff | full
   preset: "all",
   focusId: null,
   hops: 0,
   starMode: false,
   selectedId: null,
-  forceEdgeLabels: null, // null=auto, true=on, false=off
+  forceEdgeLabels: null,
   origins: new Set(Object.keys(ORIGIN_META)),
   layers: new Set(Object.keys(LAYERS)),
   relcats: new Set(Object.keys(RELCAT_META)),
 };
 
-// Populate KPIs & Search Datalist
 document.getElementById("kpi-nodes").textContent = KG.entities.length;
 document.getElementById("kpi-edges").textContent = KG.edges.length;
+document.getElementById("kpi-terms").textContent = KG.terms.length;
 document.getElementById("entity-datalist").innerHTML = KG.entities
   .map(e => `<option value="${e.label}">${e.id} · ${CLASS_MAP[e.class_id].label_zh}${e.aliases.length ? " (" + e.aliases.join("/") + ")" : ""}</option>`)
   .join("");
 
-// Build Sidebar Controls
 function renderPresets() {
   const box = document.getElementById("preset-buttons");
   box.innerHTML = "";
@@ -441,7 +386,6 @@ function renderPresets() {
 }
 
 function buildFilters() {
-  // Edge Origins
   const origCounts = KG.edges.reduce((m, e) => ((m[e.origin] = (m[e.origin] || 0) + 1), m), {});
   const oBox = document.getElementById("origin-filters");
   for (const [k, meta] of Object.entries(ORIGIN_META)) {
@@ -455,7 +399,6 @@ function buildFilters() {
     oBox.appendChild(lbl);
   }
 
-  // Semantic Layers
   const layerCounts = KG.entities.reduce((m, e) => {
     const l = CLASS_MAP[e.class_id].layer;
     m[l] = (m[l] || 0) + 1;
@@ -473,7 +416,6 @@ function buildFilters() {
     lBox.appendChild(lbl);
   }
 
-  // Relation Categories
   const rcCounts = KG.edges.reduce((m, e) => {
     const c = REL_MAP[e.predicate_id].category;
     m[c] = (m[c] || 0) + 1;
@@ -505,7 +447,6 @@ document.getElementById("toggle-all-relcats").onclick = () => {
   refreshGraph();
 };
 
-// Initialize vis-network
 const nodesDS = new vis.DataSet();
 const edgesDS = new vis.DataSet();
 const network = new vis.Network(
@@ -515,62 +456,50 @@ const network = new vis.Network(
     physics: {
       solver: "forceAtlas2Based",
       forceAtlas2Based: {
-        gravitationalConstant: -75,
-        centralGravity: 0.012,
-        springLength: 115,
-        springConstant: 0.07,
+        gravitationalConstant: -85,
+        centralGravity: 0.011,
+        springLength: 120,
+        springConstant: 0.065,
         damping: 0.45,
       },
-      stabilization: { iterations: 260, updateInterval: 25 },
+      stabilization: { iterations: 280, updateInterval: 25 },
     },
     nodes: {
       shape: "dot",
       borderWidth: 1.5,
-      font: { size: 12.5, face: '"PingFang SC","Microsoft YaHei",sans-serif' },
-      shadow: { enabled: false },
+      font: { size: 12, face: '"PingFang SC","Microsoft YaHei",sans-serif' },
     },
     edges: {
       arrows: { to: { enabled: true, scaleFactor: 0.55 } },
       font: { size: 10, align: "middle", strokeWidth: 3 },
       smooth: { type: "continuous", roundness: 0.18 },
-      width: 1.5,
+      width: 1.4,
     },
-    interaction: { hover: true, tooltipDelay: 120, navigationButtons: false },
+    interaction: { hover: true, tooltipDelay: 120 },
   }
 );
 
-function shortLabel(text, maxLen = 14) {
+function shortLabel(text, maxLen = 13) {
   return text.length > maxLen ? text.slice(0, maxLen) + "…" : text;
 }
 
 let settleTimer = null;
 function refreshGraph() {
-  // 1. Filter entities by mode & layer
-  let poolEntities = KG.entities.filter(e => {
-    const cls = CLASS_MAP[e.class_id];
-    if (!state.layers.has(cls.layer)) return false;
-    if (state.mode === "core" && e.scope_tier !== "core") return false;
-    if (state.mode === "diff" && e.scope_tier === "term") return false;
-    return true;
-  });
+  let poolEntities = KG.entities.filter(e => state.layers.has(CLASS_MAP[e.class_id].layer));
   const poolSet = new Set(poolEntities.map(e => e.id));
+  let poolEdges = KG.edges.filter(ed =>
+    poolSet.has(ed.subject_id) &&
+    poolSet.has(ed.object_id) &&
+    state.origins.has(ed.origin) &&
+    state.relcats.has(REL_MAP[ed.predicate_id].category)
+  );
 
-  // 2. Filter edges
-  let poolEdges = KG.edges.filter(ed => {
-    if (!poolSet.has(ed.subject_id) || !poolSet.has(ed.object_id)) return false;
-    if (!state.origins.has(ed.origin)) return false;
-    if (!state.relcats.has(REL_MAP[ed.predicate_id].category)) return false;
-    return true;
-  });
-
-  // 3. Apply focus neighborhood or 1-hop star mode
   let shownEntities = poolEntities;
   let shownEdges = poolEdges;
   const activeFocus = state.starMode ? state.selectedId : state.focusId;
   const activeHops = state.starMode ? 1 : state.hops;
 
   if (activeFocus && ENTITY_MAP[activeFocus]) {
-    // Ensure focused node is included even if mode filtered it
     const keep = new Set([activeFocus]);
     const allEdgesPool = KG.edges.filter(ed => state.origins.has(ed.origin) && state.relcats.has(REL_MAP[ed.predicate_id].category));
     for (let h = 0; h < activeHops; h++) {
@@ -588,14 +517,12 @@ function refreshGraph() {
     );
   }
 
-  // Degree calculation
   const deg = {};
   shownEdges.forEach(ed => {
     deg[ed.subject_id] = (deg[ed.subject_id] || 0) + 1;
     deg[ed.object_id] = (deg[ed.object_id] || 0) + 1;
   });
 
-  // 4. Deterministic 1-hop Star Layout (directly inspired by linear-algebra-kg focus_eigenvalue.png!)
   const isStar = Boolean(state.starMode && activeFocus);
   const pos = {};
   if (isStar) {
@@ -625,44 +552,41 @@ function refreshGraph() {
 
   nodesDS.add(shownEntities.map(e => {
     const cls = CLASS_MAP[e.class_id];
-    const isDiffOrphan = state.mode === "diff" && e.was_orphan_in_v1;
     const isFocusNode = e.id === activeFocus;
-    const baseSize = isFocusNode ? 28 : (isStar ? 15 : 9) + Math.min((deg[e.id] || 0) * 1.15, 16);
+    const baseSize = isFocusNode ? 28 : (isStar ? 15 : 8.5) + Math.min((deg[e.id] || 0) * 1.1, 16);
     const shape = e.class_id === "ReviewRule" ? "diamond" : (e.class_id === "PartVariant" ? "box" : (e.class_id === "Project" || e.class_id === "ProductFamily" ? "hexagon" : "dot"));
     return {
       id: e.id,
-      label: isStar || isFocusNode ? e.label : shortLabel(e.label, 13),
+      label: isStar || isFocusNode ? e.label : shortLabel(e.label, 12),
       ...(pos[e.id] || {}),
       shape,
       size: baseSize,
-      borderWidth: isDiffOrphan ? 3.5 : (isFocusNode ? 3 : 1.5),
+      borderWidth: isFocusNode ? 3 : 1.5,
       font: {
-        size: isFocusNode ? 16 : (isStar ? 13.5 : 11.5),
-        bold: isFocusNode || isDiffOrphan,
+        size: isFocusNode ? 16 : (isStar ? 13.5 : 11),
+        bold: isFocusNode,
         color: shape === "box" ? "#ffffff" : txtColor,
       },
       color: {
         background: cls.color,
-        border: isDiffOrphan ? "#e03e2d" : (e.origin === "repaired" ? css("--orig-repaired") : cls.color),
+        border: cls.color,
         highlight: { background: cls.color, border: txtColor },
       },
-      title: `${e.label}\nID: ${e.id}｜类型: ${cls.label_zh} (${e.class_id})` +
-             (e.was_orphan_in_v1 ? "\n★ V1 中曾为孤立节点，V2 已修复连通" : ""),
+      title: `${e.label}\nID: ${e.id}｜类型: ${cls.label_zh} (${e.class_id})`,
     };
   }));
 
   edgesDS.add(shownEdges.map(ed => {
     const rel = REL_MAP[ed.predicate_id];
     const om = ORIGIN_META[ed.origin];
-    const faded = state.mode === "diff" && ed.origin === "baseline";
     return {
       id: ed.id,
       from: ed.subject_id,
       to: ed.object_id,
       label: showEdgeLabels ? rel.label_zh : undefined,
       dashes: om.dashed ? [6, 5] : false,
-      width: state.mode === "diff" && !faded ? 2.6 : (ed.origin === "inferred" ? 2.2 : 1.4),
-      color: { color: css(om.colorVar), opacity: faded ? 0.22 : 0.88, highlight: css("--accent") },
+      width: ed.origin === "inferred" ? 2.2 : 1.4,
+      color: { color: css(om.colorVar), opacity: 0.85, highlight: css("--accent") },
       font: {
         size: isStar ? 12 : 9.5,
         color: mutedColor,
@@ -682,7 +606,7 @@ function refreshGraph() {
   clearTimeout(settleTimer);
   if (isStar) {
     network.setOptions({ physics: false, edges: { smooth: false } });
-    network.fit({ animation: { duration: 350, easingFunction: "easeOutQuad" } });
+    network.fit({ animation: { duration: 320, easingFunction: "easeOutQuad" } });
   } else {
     network.setOptions({ physics: true, edges: { smooth: { type: "continuous", roundness: 0.18 } } });
     const done = () => {
@@ -690,11 +614,10 @@ function refreshGraph() {
       network.fit({ animation: { duration: 300, easingFunction: "easeOutQuad" } });
     };
     network.once("stabilizationIterationsDone", done);
-    settleTimer = setTimeout(done, 2600);
+    settleTimer = setTimeout(done, 2800);
   }
 }
 
-// Inspector Drawer
 function openInspector(entityId) {
   const e = ENTITY_MAP[entityId];
   if (!e) return;
@@ -706,7 +629,6 @@ function openInspector(entityId) {
   document.getElementById("insp-meta").innerHTML =
     `<span class="badge"><span class="dot" style="background:${cls.color};width:8px;height:8px"></span>${cls.label_zh} (${e.class_id})</span>` +
     `<span class="badge">${layer.label_zh}</span>` +
-    (e.was_orphan_in_v1 ? `<span class="badge orphan-fix">V1 曾孤立 → V2 已连通</span>` : "") +
     `<span class="badge">ID: ${e.id}</span>`;
 
   const outE = KG.edges.filter(ed => ed.subject_id === entityId);
@@ -718,10 +640,8 @@ function openInspector(entityId) {
     <button class="btn outline" onclick="resetFocus()">重置全图</button>
   </div>`;
 
-  // Attributes table
   const attrRows = [];
   if (e.aliases.length) attrRows.push(["别名 / 关键词", e.aliases.join(" / ")]);
-  if (e.v1_ids && e.v1_ids.length) attrRows.push(["合并 V1 ID", e.v1_ids.join(", ")]);
   for (const [k, v] of Object.entries(e.attributes || {})) {
     attrRows.push([k, typeof v === "object" ? JSON.stringify(v) : String(v)]);
   }
@@ -731,7 +651,6 @@ function openInspector(entityId) {
       `</table>`;
   }
 
-  // Outgoing / Incoming relations
   const renderRelItem = (ed, isOut) => {
     const otherId = isOut ? ed.object_id : ed.subject_id;
     const other = ENTITY_MAP[otherId];
@@ -751,7 +670,6 @@ function openInspector(entityId) {
   html += `<h2>入边关系（${inE.length}）</h2>` +
     (inE.length ? `<ul class="rel-list">${inE.map(ed => renderRelItem(ed, false)).join("")}</ul>` : `<div class="sub">无入边</div>`);
 
-  // Evidence Snippets
   const evCards = (e.evidence_refs || []).map(id => KG.evidence_snippets[id] ? [id, KG.evidence_snippets[id]] : null).filter(Boolean);
   if (evCards.length) {
     html += `<h2>PBC 原件证据溯源（${evCards.length}）</h2>` +
@@ -815,13 +733,8 @@ window.jumpToNode = id => {
   }
 };
 
-// Event bindings
-network.on("click", p => {
-  if (p.nodes.length) openInspector(p.nodes[0]);
-});
-network.on("doubleClick", p => {
-  if (p.nodes.length) window.enterStar(p.nodes[0]);
-});
+network.on("click", p => { if (p.nodes.length) openInspector(p.nodes[0]); });
+network.on("doubleClick", p => { if (p.nodes.length) window.enterStar(p.nodes[0]); });
 document.getElementById("insp-close").onclick = () => {
   document.getElementById("inspector").classList.remove("open");
   document.querySelector(".stage").classList.remove("insp-open");
@@ -840,21 +753,8 @@ document.getElementById("search-input").addEventListener("change", e => {
   if (hit) window.jumpToNode(hit.id);
 });
 
-document.querySelectorAll("#view-mode-group .btn").forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll("#view-mode-group .btn").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    state.mode = btn.dataset.mode;
-    state.starMode = false;
-    state.focusId = null;
-    state.preset = "all";
-    renderPresets();
-    refreshGraph();
-  };
-});
-
 document.getElementById("btn-star").onclick = () => {
-  const target = state.selectedId || "JC-PARTREV-SMALL";
+  const target = state.selectedId || "JC-R-SEAL-NBR";
   state.starMode = !state.starMode;
   if (state.starMode) state.selectedId = target;
   refreshGraph();
@@ -870,6 +770,7 @@ document.getElementById("btn-labels").onclick = e => {
 };
 
 document.getElementById("btn-fit").onclick = () => network.fit({ animation: { duration: 300 } });
+document.getElementById("btn-reset").onclick = () => window.resetFocus();
 
 document.getElementById("btn-theme").onclick = () => {
   const dark = document.documentElement.getAttribute("data-theme") === "dark";
@@ -877,56 +778,6 @@ document.getElementById("btn-theme").onclick = () => {
   refreshGraph();
 };
 
-// Audit & OCR Cleaning Modal
-const modal = document.getElementById("audit-modal");
-document.getElementById("btn-audit").onclick = () => { modal.classList.add("open"); renderModalTab("compare"); };
-document.getElementById("modal-close").onclick = () => modal.classList.remove("open");
-modal.onclick = e => { if (e.target === modal) modal.classList.remove("open"); };
-document.querySelectorAll("#modal-tabs .btn").forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll("#modal-tabs .btn").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderModalTab(btn.dataset.tab);
-  };
-});
-
-function renderModalTab(tab) {
-  const body = document.getElementById("modal-body");
-  const cmp = KG.audit_comparison;
-  if (tab === "compare") {
-    const v1 = cmp.v1_baseline, v2 = cmp.v2_optimized;
-    const rows = [
-      ["两轨实体 ID 复用", "0 个共享 ID（阶段一与全文版彻底割裂）", "统一命名空间（100% 融合，保留 v1_ids 溯源）"],
-      ["孤立/悬空实体数量", `${v1.total_orphan_entities} 个（阶段一 10 + 全文版 10 主零件）`, `${v2.orphan_entities} 个（严格零孤立校验 PASS）`],
-      ["材料规范 → 零件归属边", "0 条（全文版仅挂在系列，零件归属丢失）", `${v2.matspec_linked_to_part} 条（主零件与 BOM 实例位全连通）`],
-      ["尺寸规格 → 特征/零件边", "0 条（仅靠 scope 元数据悬空）", `${v2.dimspec_linked_to_part_or_feature} 条（绑定到具体几何特征与零件版本）`],
-      ["图面标注 → 图页/规格边", "0 条（Annotation 孤立）", `${v2.annotations_linked_to_sheet} 条（Sheet → Annotation → Spec 完整证据链）`],
-      ["一图多料号变体建模", "0 个（仅字符串数组，无法挂长短款尺寸表）", `${v2.part_variants_modeled} 个 PartVariant（含大壳短/长款独立尺寸表）`],
-      ["DRB 企业设计手册分类", "借壳归入 CustomerRequirement（语义错位）", "新增独立类 EnterpriseStandard"],
-      ["OCR 污染术语与错切别名", `${v1.ocr_corrupted_terms} 处错词/截断/垃圾别名`, "全部清洗修复 + 同名「开口」按标准分域消歧"],
-      ["自动推理验证实图能力", "1 张（Python 硬编码单张小 O 环图）", `${v2.auto_verified_real_drawings} 张 PASS（小O环+中O环）+ ${v2.false_positive_prevented} 张金属大壳防误报消歧`],
-      ["本地独立运行校验", "强依赖缺失的外部参考规范目录，本地无法复跑", "完全自包含 TBox Schema + 校验器一键通过"],
-    ];
-    body.innerHTML = `<table class="audit"><thead><tr><th>审计维度</th><th>V1 基线（PoC知识库）</th><th>V2 优化版（当前图谱）</th></tr></thead><tbody>` +
-      rows.map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="add-txt">${r[2]}</td></tr>`).join("") + `</tbody></table>`;
-  } else if (tab === "inference") {
-    body.innerHTML = `<table class="audit"><thead><tr><th>规则 ID</th><th>评审目标</th><th>V2 本体推理结果</th><th>V1 基线状态</th><th>推理路径与依据</th></tr></thead><tbody>` +
-      KG.inference_results.map(r => {
-        const cls = r.outcome === "PASS" ? "pass-pill" : (r.outcome === "NOT_APPLICABLE" ? "na-pill" : "unk-pill");
-        return `<tr><td><code>${r.rule_id}</code></td><td>${escapeHtml(r.target_label)}</td><td><span class="${cls}">${escapeHtml(r.outcome)}</span></td><td>${escapeHtml(r.v1_outcome)}</td><td><div>${escapeHtml(r.note)}</div><div class="sub" style="font-family:monospace">${escapeHtml(r.reasoning_path)}</div></td></tr>`;
-      }).join("") + `</tbody></table>`;
-  } else {
-    body.innerHTML = `<table class="audit"><thead><tr><th>术语 ID</th><th>V1 原标签 / 别名</th><th>V2 清洗后标签 / 别名</th><th>修复原因</th></tr></thead><tbody>` +
-      cmp.term_cleaning_log.map(item => `<tr>
-        <td><code>${item.id}</code></td>
-        <td><span class="del-txt">${escapeHtml(item.old_label)}</span><div class="sub">${escapeHtml(JSON.stringify(item.old_aliases))}</div></td>
-        <td><span class="add-txt">${escapeHtml(item.new_label)}</span><div class="sub">${escapeHtml(JSON.stringify(item.new_aliases))}</div></td>
-        <td>${escapeHtml(item.reason)}</td>
-      </tr>`).join("") + `</tbody></table>`;
-  }
-}
-
-// Initial boot
 buildFilters();
 renderPresets();
 refreshGraph();
