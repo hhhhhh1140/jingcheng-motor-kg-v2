@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:jingcheng:kg:v2:ontology",
+  "title": "Jingcheng Motor Unified Engineering Knowledge Graph Schema V2",
+  "type": "object",
+  "required": [
+    "meta",
+    "tbox",
+    "entities",
+    "terms",
+    "edges",
+    "rules",
+    "inference_results",
+    "audit_comparison"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["version", "title", "generated_at", "baseline_sources"],
+      "properties": {
+        "version": { "type": "string" },
+        "title": { "type": "string" },
+        "generated_at": { "type": "string" },
+        "baseline_sources": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "tbox": {
+      "type": "object",
+      "required": ["layers", "classes", "relations"],
+      "properties": {
+        "layers": { "type": "object" },
+        "classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "label_zh", "layer", "parent_ids", "color"],
+            "properties": {
+              "id": { "type": "string" },
+              "label_zh": { "type": "string" },
+              "layer": { "type": "string" },
+              "parent_ids": { "type": "array", "items": { "type": "string" } },
+              "color": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "label_zh", "domain", "range", "category"],
+            "properties": {
+              "id": { "type": "string" },
+              "label_zh": { "type": "string" },
+              "domain": { "type": "array", "items": { "type": "string" } },
+              "range": { "type": "array", "items": { "type": "string" } },
+              "category": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "class_id", "label", "origin", "scope_tier"],
+        "properties": {
+          "id": { "type": "string" },
+          "class_id": { "type": "string" },
+          "label": { "type": "string" },
+          "aliases": { "type": "array", "items": { "type": "string" } },
+          "origin": { "enum": ["baseline", "unified", "enriched", "repaired"] },
+          "scope_tier": { "enum": ["core", "document", "term"] },
+          "v1_ids": { "type": "array", "items": { "type": "string" } },
+          "was_orphan_in_v1": { "type": "boolean" },
+          "attributes": { "type": "object" },
+          "evidence_refs": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "terms": { "type": "array" },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "subject_id", "predicate_id", "object_id", "origin", "validation_status"],
+        "properties": {
+          "id": { "type": "string" },
+          "subject_id": { "type": "string" },
+          "predicate_id": { "type": "string" },
+          "object_id": { "type": "string" },
+          "origin": { "enum": ["baseline", "repaired", "inferred", "enriched"] },
+          "validation_status": { "enum": ["CONFIRMED", "DERIVED", "CANDIDATE", "UNVERIFIED_GAP"] },
+          "evidence_refs": { "type": "array", "items": { "type": "string" } },
+          "rule_id": { "type": ["string", "null"] },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "rules": { "type": "array" },
+    "inference_results": { "type": "array" },
+    "audit_comparison": { "type": "object" }
+  }
+}

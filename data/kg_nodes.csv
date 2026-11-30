@@ -1,0 +1,264 @@
+﻿id,label,class_id,class_zh,scope_tier,origin,was_orphan_in_v1,aliases
+JC-PROJ-POC,精成电机研发设计评审 PoC,Project,项目,core,unified,True,
+JC-FAMILY-578,578 系列,ProductFamily,产品系列,core,unified,False,578|PW578
+JC-FAMILY-V28,V28 系列,ProductFamily,产品系列,core,unified,True,V28
+JC-FAMILY-V29,V29 系列,ProductFamily,产品系列,core,unified,True,V29
+JC-FAMILY-V30,V30 系列,ProductFamily,产品系列,core,unified,False,V30
+JC-ESTD-DRB,摇窗电机设计手册 DRB-减速箱,EnterpriseStandard,企业设计手册,core,repaired,False,QMS-MI164-01|DRB-减速箱
+JC-STD-EMC,电动汽车用驱动电机系统,Standard,国家标准,core,unified,False,
+JC-SRC-EMC,GB/T 18488-2024,StandardVersion,标准版本,core,unified,False,
+JC-REQ-EMC,客户安全项：电磁兼容 (EMC),CustomerRequirement,客户安全需求,core,unified,True,
+JC-STD-TOX,汽车禁用物质要求,Standard,国家标准,core,unified,False,
+JC-SRC-TOX,GB/T 30512-2014,StandardVersion,标准版本,core,unified,False,
+JC-REQ-TOX,客户安全项：汽车禁用物质,CustomerRequirement,客户安全需求,core,unified,True,
+JC-STD-IP,外壳防护等级 (IP 代码),Standard,国家标准,core,unified,False,
+JC-SRC-IP,GB/T 4208-2017,StandardVersion,标准版本,core,unified,False,
+JC-REQ-IP,客户安全项：外壳防护等级,CustomerRequirement,客户安全需求,core,unified,True,
+JC-STD-PINCH,乘用车内部凸出物,Standard,国家标准,core,unified,False,
+JC-SRC-PINCH,GB 11552-2009,StandardVersion,标准版本,core,unified,False,
+JC-REQ-PINCH,客户安全项：电动车窗防夹,CustomerRequirement,客户安全需求,core,unified,True,
+JC-CLAUSE-DRB-5.1.3.1,DRB §5.1.3.1 齿轮盒材料,Clause,规范条款,core,unified,False,
+JC-CLAUSE-DRB-5.1.5.3,DRB §5.1.5.3 轴间中心距,Clause,规范条款,core,unified,False,
+JC-CLAUSE-DRB-5.2.12,DRB §5.2.12 斜齿轮/蜗杆材料,Clause,规范条款,core,unified,False,
+JC-CLAUSE-DRB-5.2.14.2,DRB §5.2.14.2 斜齿轮与小O环配合,Clause,规范条款,core,unified,False,
+JC-CLAUSE-DRB-5.7.2.2,DRB §5.7.2.2 密封圈材料,Clause,规范条款,core,unified,False,
+JC-CLAUSE-DRB-5.7.4,DRB §5.7.4 O形圈预拉伸与压缩率,Clause,规范条款,core,unified,False,
+JC-CLAUSE-EMC-5.5,GB/T 18488 §5.5 电磁兼容,Clause,规范条款,core,unified,False,
+JC-CLAUSE-TOX-4.2,GB/T 30512 §4.2 禁用物质限量,Clause,规范条款,core,unified,False,
+JC-CLAUSE-TOX-ANNEXA,GB/T 30512 附录A 豁免表,Clause,规范条款,core,unified,False,
+JC-CLAUSE-IP-4-6-14,GB/T 4208 §4/5/6/14 IP防护试验,Clause,规范条款,core,unified,False,
+JC-CLAUSE-PINCH-4.8.3,GB 11552 §4.8.3 电动车窗防夹,Clause,规范条款,core,unified,False,
+JC-MAT-NBR,NBR (丁腈橡胶),MaterialGrade,材料牌号,core,unified,False,NBR|丁腈橡胶|丁晴橡胶
+JC-MAT-BDJ3-ZM,BDJ3+ZM (镀锌铝镁钢板),MaterialGrade,材料牌号,core,unified,False,BDJ3+ZM
+JC-MAT-PBT-GF30,PBT+GF30% (玻纤增强PBT),MaterialGrade,材料牌号,core,unified,True,PBT+GF30%
+JC-MAT-POM,POM (聚甲醛),MaterialGrade,材料牌号,core,unified,False,POM
+JC-MAT-PA66-GF15,PA66+GF15% (玻纤尼龙),MaterialGrade,材料牌号,core,unified,False,PA66+GF15%|PA66
+JC-MAT-S20C,S20C (碳素结构钢),MaterialGrade,材料牌号,core,unified,False,S20C
+JC-MAT-EPDM,EPDM (三元乙丙橡胶),MaterialGrade,材料牌号,core,unified,True,EPDM
+JC-PART-GEARBOX-HOUSING,齿轮盒 (塑料壳体),Housing,外壳/大壳,core,unified,True,齿轮盒
+JC-PART-WORM,蜗杆,Gear,齿轮/蜗杆,core,unified,True,蜗杆
+JC-PART-HELICAL-GEAR,斜齿轮 / 蜗轮,Gear,齿轮/蜗杆,core,unified,True,斜齿轮|蜗轮
+JC-PART-SEALING-RING,O形密封圈 (主类),SealingRing,密封圈,core,unified,True,密封圈|防水圈|O形密封圈
+JC-PART-SMALL,V28 小 O 环,SealingRing,密封圈,core,unified,False,V28-小O环|小O防水圈
+JC-PART-MID,中 O 环,SealingRing,密封圈,core,unified,False,中O环|206126A
+JC-PART-HOUSING,V28 金属大壳,Housing,外壳/大壳,core,unified,False,V28大壳|电机大壳
+JC-PART-BEARING-HOLDER,轴承固定座,Part,标准零件主类,core,unified,True,轴承固定座
+JC-PART-BUFFER,橡胶缓冲件 (缓冲柱/缓冲块),Part,标准零件主类,core,unified,True,缓冲柱|缓冲块
+JC-PART-BRAKE,刹车片,Part,标准零件主类,core,unified,True,刹车片
+JC-PART-COVER,减速箱上盖,Part,标准零件主类,core,unified,True,上盖
+JC-PART-MEMBRANE,半透膜,Part,标准零件主类,core,unified,True,半透膜
+JC-PART-OUTPUT-PLATE,出力板,Part,标准零件主类,core,unified,False,出力板
+JC-PART-OUTPUT-SHAFT,出力轴,Part,标准零件主类,core,unified,False,出力轴
+JC-PART-BEARING,轴承 / 含油轴承,Part,标准零件主类,core,unified,False,轴承|含油轴承
+JC-PART-SMALL-HOUSING,K模小壳 (连接器壳),Housing,外壳/大壳,core,unified,False,K模小壳|小壳
+JC-ASM-GEARBOX-578,578 系列减速箱总成,Assembly,总成,core,unified,False,
+JC-OCC-578-P01,578·齿轮盒,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P02,578·蜗杆,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P03,578·蜗轮,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P04,578·出力板,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P05,578·缓冲块,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P06,578·上盖,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P07,578·密封圈,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-578-P08,578·轴承固定座,PartOccurrence,装配实例位,document,unified,False,
+JC-PART-STD-滚珠,滚珠,Part,标准零件主类,document,enriched,False,
+JC-OCC-578-P09,578·滚珠,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-578-P10,578·轴承,PartOccurrence,装配实例位,document,unified,False,
+JC-PART-STD-垫片,垫片,Part,标准零件主类,document,enriched,False,
+JC-OCC-578-P11,578·垫片,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-578-P12,578·出力轴,PartOccurrence,装配实例位,document,unified,False,
+JC-PART-STD-轴衬套,轴衬套,Part,标准零件主类,document,enriched,False,
+JC-OCC-578-P13,578·轴衬套,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-578-P14,578·半透膜,PartOccurrence,装配实例位,document,unified,False,
+JC-ASM-GEARBOX-V28,V28 系列减速箱总成,Assembly,总成,core,unified,False,
+JC-OCC-V28-P01,V28·齿轮盒,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V28-P02,V28·蜗杆,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V28-P03,V28·蜗轮,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V28-P04,V28·缓冲柱,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V28-P05,V28·刹车片,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-V28-P06,V28·含油轴承,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-V28-P07,V28·轴承固定座,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-V28-P08,V28·上盖,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V28-P09,V28·密封圈,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V28-P10,V28·半透膜,PartOccurrence,装配实例位,document,unified,False,
+JC-ASM-GEARBOX-V30,V30 系列减速箱总成,Assembly,总成,core,unified,False,
+JC-OCC-V30-P01,V30·齿轮盒,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V30-P02,V30·蜗杆,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V30-P03,V30·蜗轮,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V30-P04,V30·缓冲柱,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V30-P05,V30·刹车片,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-V30-P06,V30·含油轴承,PartOccurrence,装配实例位,document,unified,False,
+JC-OCC-V30-P07,V30·上盖,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V30-P08,V30·密封圈,PartOccurrence,装配实例位,core,unified,False,
+JC-OCC-V30-P09,V30·半透膜,PartOccurrence,装配实例位,document,unified,False,
+JC-SPEC-DRB-578-GEARBOX,DRB 578齿轮盒材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-V28-GEARBOX,DRB V28齿轮盒材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-V30-GEARBOX,DRB V30齿轮盒材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-578-GEAR,DRB 578斜齿轮材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-V28-GEAR,DRB V28斜齿轮材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-V30-GEAR,DRB V30斜齿轮材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-ALL-WORM,DRB 578/V28/V30蜗杆材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-578-SEAL,DRB 578密封圈材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-SPEC-DRB-V28-SEAL,DRB V28密封圈材料规范,MaterialSpecification,材料规范,core,unified,False,
+JC-DRAW-SMALL,图纸 DW206105,Drawing,工程图号,core,baseline,False,
+JC-DWREV-SMALL,DW206105 (2D 1.5),DrawingRevision,图纸版本,core,baseline,False,
+JC-SHEET-SMALL,DW206105 第1页,Sheet,图页,core,baseline,False,
+JC-PARTREV-SMALL,V28 小 O 环 · Rev 1.5,PartRevision,零件版本,core,baseline,False,
+JC-VAR-206105AA,料号 206105AA (供方 L043),PartVariant,料号变体,core,enriched,False,
+JC-VAR-206105BA,料号 206105BA (供方 L088),PartVariant,料号变体,core,enriched,False,
+JC-SPEC-SMALL,DW206105 图栏材料规范,MaterialSpecification,材料规范,core,baseline,False,
+JC-ANN-SMALL,图栏 MATERIAL: NBR,Annotation,图面标注,core,baseline,False,
+JC-FEAT-SMALL-SECTION,小O环圆截面 (A-A),FeatureOccurrence,几何特征面,core,enriched,False,
+JC-FEAT-SMALL-INNER,小O环内径配合面,FeatureOccurrence,几何特征面,core,enriched,False,
+JC-DIM-SMALL-SECTION,小O环线径 Ø2.00 mm,DimensionSpecification,尺寸规格,core,baseline,False,
+JC-TOL-SMALL-SECTION,公差 ±0.05 mm,DimensionalTolerance,尺寸公差,core,baseline,False,
+JC-DIM-SMALL-SPAN,小O环内侧跨距 7.40 mm,DimensionSpecification,尺寸规格,core,baseline,False,
+JC-TOL-SMALL-SPAN,公差 ±0.15 mm,DimensionalTolerance,尺寸公差,core,baseline,False,
+JC-PROC-SMALL-MECH,小O环硬度/拉伸性能要求,ProcessRequirement,工艺/试验要求,core,enriched,False,
+JC-DRAW-MID,图纸 DW206126,Drawing,工程图号,core,baseline,False,
+JC-DWREV-MID,DW206126 (2D 1.0),DrawingRevision,图纸版本,core,baseline,False,
+JC-SHEET-MID,DW206126 第1页,Sheet,图页,core,baseline,False,
+JC-PARTREV-MID,中 O 环 · Rev 1.0 (206126A),PartRevision,零件版本,core,baseline,False,
+JC-SPEC-MID,DW206126 图栏材料规范,MaterialSpecification,材料规范,core,baseline,False,
+JC-ANN-MID,图栏 MATERIAL: NBR,Annotation,图面标注,core,baseline,False,
+JC-FEAT-MID-SECTION,中O环圆截面 (A-A),FeatureOccurrence,几何特征面,core,enriched,False,
+JC-FEAT-MID-INNER,中O环内径密封面 (Ø26.40),FeatureOccurrence,几何特征面,core,enriched,False,
+JC-DIM-MID-SECTION,中O环线径 Ø2.00 mm,DimensionSpecification,尺寸规格,core,baseline,False,
+JC-TOL-MID-SECTION,公差 ±0.05 mm,DimensionalTolerance,尺寸公差,core,baseline,False,
+JC-DIM-MID-INNER,中O环内径 Ø26.40 mm,DimensionSpecification,尺寸规格,core,baseline,False,
+JC-TOL-MID-INNER,公差 ±0.15 mm,DimensionalTolerance,尺寸公差,core,baseline,False,
+JC-PROC-MID-COMPSET,中O环压缩永久变形与硬度要求,ProcessRequirement,工艺/试验要求,core,enriched,False,
+JC-DRAW-HOUSING,图纸 DW303101,Drawing,工程图号,core,baseline,False,
+JC-DWREV-HOUSING,DW303101 (2D 1.7),DrawingRevision,图纸版本,core,baseline,False,
+JC-SHEET-HOUSING,DW303101 第1页,Sheet,图页,core,baseline,False,
+JC-PARTREV-HOUSING,V28 金属大壳 · Rev 1.7,PartRevision,零件版本,core,baseline,False,
+JC-VAR-303101A,303101A 短款 (30叠厚),PartVariant,料号变体,core,enriched,False,
+JC-VAR-303102A,303102A 长款 (38叠厚),PartVariant,料号变体,core,enriched,False,
+JC-SPEC-HOUSING,DW303101 图栏材料规范,MaterialSpecification,材料规范,core,baseline,False,
+JC-ANN-HOUSING,图栏 MATERIAL: BDJ3+ZM,Annotation,图面标注,core,baseline,False,
+JC-PROC-HOUSING-LEAK,大壳注记5 零件漏气试验,ProcessRequirement,工艺/试验要求,core,baseline,False,
+JC-SURF-HOUSING-COAT,大壳镀层 ≥7μm & 盐雾 216h,SurfaceSpecification,表面粗糙度,core,enriched,False,
+JC-DIM-HOUSING-WALL,大壳壁厚最小要求 (1.45/1.35 min),DimensionSpecification,尺寸规格,core,enriched,False,
+JC-ROLE-SEALING,动态密封面 (SealingSurface),FunctionalRole,功能角色,core,unified,False,
+JC-FEAT-GEAR-PHI27,V28斜齿轮 Ø27 密封配合面 [缺图占位],FeatureOccurrence,几何特征面,core,enriched,False,
+JC-FEAT-GEAR-BORE,V28斜齿轮内孔 (小O环配合位) [缺图占位],FeatureOccurrence,几何特征面,core,enriched,False,
+JC-SURF-GEAR-RA,动态密封面 Ra 0.3~2.5 μm (待核单位),SurfaceSpecification,表面粗糙度,core,enriched,False,
+JC-CASE-06,案例#1 连接器插入力过大 / 卡扣毛刺,HistoricalCase,历史失效案例,core,unified,False,
+JC-MODE-6,连接器插入力过大 / 卡扣毛刺,FailureMode,标准失效模式,core,repaired,False,
+JC-CAUSE-6,产品设计不合理，卡扣部未加R0.3圆角过渡；；模具结构设计不合理，卡扣部入子分型线设计在棱角部,FailureCause,失效根因,core,baseline,False,
+JC-CONTROL-6,连接器卡扣部增加R0.3圆角过渡；分型线位置变更,Control,预防/整改措施,core,baseline,False,
+JC-ECN-ECN230725002,ECN230725002,ECN,工程变更单,core,enriched,False,
+JC-CASE-07,案例#2 中O环动态密封处运转异音,HistoricalCase,历史失效案例,core,unified,False,
+JC-MODE-7,中O环动态密封处运转异音,FailureMode,标准失效模式,core,repaired,False,
+JC-CAUSE-7,斜齿轮中O环安装位置表面粗糙影响储油，造成运转异音,FailureCause,失效根因,core,baseline,False,
+JC-CONTROL-7,斜齿轮动态密封处，规定φ27位置粗糙度Ra:0.3~2.5,Control,预防/整改措施,core,baseline,False,
+JC-ECN-ECN231030004,ECN231030004,ECN,工程变更单,core,enriched,False,
+JC-CASE-08,案例#3 齿轮盒垂直度不良率高,HistoricalCase,历史失效案例,core,unified,False,
+JC-MODE-8,齿轮盒垂直度不良率高,FailureMode,标准失效模式,core,repaired,False,
+JC-CAUSE-8,中心柱直径与模具配合间隙过大影响产品垂直度管控规格。,FailureCause,失效根因,core,baseline,False,
+JC-CONTROL-8,中心柱直径由中心柱直径：7.95～8.0mm改为7.955～7.985mm,Control,预防/整改措施,core,baseline,False,
+JC-ECN-ECN240402001,ECN240402001,ECN,工程变更单,core,enriched,False,
+JC-CASE-09,案例#4 电机轴卡滞,HistoricalCase,历史失效案例,core,unified,False,
+JC-MODE-9,电机轴卡滞,FailureMode,标准失效模式,core,repaired,False,
+JC-CAUSE-9,组大调心过小,FailureCause,失效根因,core,baseline,False,
+JC-CONTROL-9,组大调心力100~3000缩严到300~3000,Control,预防/整改措施,core,baseline,False,
+JC-ECN-ECN240624003,ECN240624003,ECN,工程变更单,core,enriched,False,
+JC-CASE-10,案例#5 分体式电机堵转电流波动,HistoricalCase,历史失效案例,core,unified,False,
+JC-MODE-10,分体式电机堵转电流波动,FailureMode,标准失效模式,core,repaired,False,
+JC-CAUSE-10,缓冲块在斜齿轮内腔间隙大，电机堵转容易产生回转,FailureCause,失效根因,core,baseline,False,
+JC-CONTROL-10,1、出力板外径φ41mm改为41.45；2、出力板与缓冲块配合上间隙为0.9mm改为0.3mm；3、出力板与斜齿轮配合下间隙为0.9mm改为0.6mm,Control,预防/整改措施,core,baseline,False,
+JC-ECN-ECN2250208001,ECN2250208001,ECN,工程变更单,core,enriched,False,
+JC-CASE-11,案例#6 橡胶件遇油膨胀致反向起动异常,HistoricalCase,历史失效案例,core,unified,False,
+JC-MODE-11,橡胶件遇油膨胀致反向起动异常,FailureMode,标准失效模式,core,repaired,False,
+JC-CAUSE-11,缓冲块EPDM材料与油脂不兼容，缓冲柱遇油膨胀后导致电机轴向阻力大，无法起动,FailureCause,失效根因,core,baseline,False,
+JC-CONTROL-11,材料由EPDM改为NBR，硬度由74±4改为80±4,Control,预防/整改措施,core,baseline,False,
+JC-ECN-ECN260702002,ECN-260702002,ECN,工程变更单,core,enriched,False,
+JC-CASE-578-PA66,578高频客诉：PA66斜齿轮吸水异音,HistoricalCase,历史失效案例,core,enriched,False,
+JC-MODE-PA66,斜齿轮啮合异音,FailureMode,标准失效模式,core,enriched,False,
+JC-CAUSE-PA66,PA66尼龙吸水性致齿厚膨胀及节圆同心度超差,FailureCause,失效根因,core,enriched,False,
+JC-CONTROL-PA66,修改斜齿轮齿套模具并实施齿厚 Xbar-R 过程管控,Control,预防/整改措施,core,enriched,False,
+JC-R-SEAL-NBR,规则：V28 密封圈材料应为 NBR,ReviewRule,评审规则,core,repaired,False,
+JC-R-GEARBOX-MATERIAL,规则：V28 塑料齿轮盒材料应为 PBT+GF30%,ReviewRule,评审规则,core,repaired,False,
+JC-R-GEARBOX-CENTER,规则：V28 齿轮盒轴间中心距 33.6±0.05,ReviewRule,评审规则,core,unified,False,
+JC-R-SEAL-FIT,规则：V28 小O环预拉伸与压缩率核对,ReviewRule,评审规则,core,unified,False,
+JC-R-DYNAMIC-SEAL-RA,规则：V28 斜齿轮 Ø27 动态密封面 Ra 0.3~2.5,ReviewRule,评审规则,core,unified,False,
+JC-R-HOUSING-LEAK,规则：V28 大壳注记5 浸水无冒泡试验,ReviewRule,评审规则,core,unified,False,
+JC-R-SUBSTANCES,规则：均质材料六类禁用物质限量,ReviewRule,评审规则,core,unified,False,
+JC-R-IP,规则：目标 IP 代码与外壳型式验证,ReviewRule,评审规则,core,unified,False,
+JC-R-PINCH-FORCE,规则：电动车窗防夹力 ≤100N 与回缩,ReviewRule,评审规则,core,unified,False,
+JC-R-EMC-RADIATED,规则：EMC 辐射发射与抗扰度核定,ReviewRule,评审规则,core,unified,False,
+JC-R-GREASE-RUBBER,规则：橡胶件与油脂兼容性 (禁用 EPDM),ReviewRule,评审规则,core,unified,False,
+JC-CLAUSE-EMC-3,GB/T 18488 第3章 术语和定义,Clause,规范条款,term,unified,False,
+JC-CLAUSE-TOX-3,GB/T 30512 第3章 术语和定义,Clause,规范条款,term,unified,False,
+JC-CLAUSE-IP-3,GB/T 4208 第3章 术语和定义,Clause,规范条款,term,unified,False,
+JC-CLAUSE-PINCH-3,GB 11552 第3章 术语和定义,Clause,规范条款,term,unified,False,
+JC-CLAUSE-DRB-TERMS,DRB 减速箱核心工程术语,Clause,规范条款,term,unified,False,
+JC-FULL-TERM-EMC-3-1,驱动电机,Concept,领域术语,term,baseline,False,drivemotor
+JC-FULL-TERM-EMC-3-2,驱动电机控制器,Concept,领域术语,term,baseline,False,drivemotorcontroller
+JC-FULL-TERM-EMC-3-3,驱动电机系统,Concept,领域术语,term,baseline,False,drivemotorsystem
+JC-FULL-TERM-EMC-3-3-1,集成式驱动电机系统,Concept,领域术语,term,baseline,False,integrateddrivemotorsystem
+JC-FULL-TERM-EMC-3-3-2,分体式驱动电机系统,Concept,领域术语,term,baseline,False,splitdrivemotorsystem
+JC-FULL-TERM-EMC-3-4,直流母线电压,Concept,领域术语,term,baseline,False,DCbusvoltage
+JC-FULL-TERM-EMC-3-5,额定电压,Concept,领域术语,term,baseline,False,ratedvoltage
+JC-FULL-TERM-EMC-3-6,输入输出特性,Concept,领域术语,term,repaired,False,input & output characteristics
+JC-FULL-TERM-EMC-3-7,持续转矩,Concept,领域术语,term,baseline,False,continuoustorque
+JC-FULL-TERM-EMC-3-8,持续功率,Concept,领域术语,term,baseline,False,continuouspower
+JC-FULL-TERM-EMC-3-9,30 分钟持续转矩,Concept,领域术语,term,repaired,False,30 min continuous torque
+JC-FULL-TERM-EMC-3-10,30 分钟持续功率,Concept,领域术语,term,repaired,False,30 min continuous power
+JC-FULL-TERM-EMC-3-11,额定转速,Concept,领域术语,term,baseline,False,ratedspeed
+JC-FULL-TERM-EMC-3-12,最高工作转速,Concept,领域术语,term,baseline,False,maximum workingspeed
+JC-FULL-TERM-EMC-3-13,转速控制精度,Concept,领域术语,term,baseline,False,speedcontrolaccuracy
+JC-FULL-TERM-EMC-3-14,转矩控制精度,Concept,领域术语,term,baseline,False,torquecontrolaccuracy
+JC-FULL-TERM-EMC-3-15,主动放电,Concept,领域术语,term,baseline,False,activedischarge
+JC-FULL-TERM-EMC-3-16,被动放电,Concept,领域术语,term,baseline,False,passivedischarge
+JC-FULL-TERM-EMC-3-17,驱动电机系统效率,Concept,领域术语,term,baseline,False,drivemotorsystemefficiency
+JC-FULL-TERM-EMC-3-18,驱动电机控制器工作电流,Concept,领域术语,term,baseline,False,drivemotorcontrollercurrent
+JC-FULL-TERM-EMC-3-19,驱动电机控制器最大工作电流,Concept,领域术语,term,baseline,False,drivemotorcontrollermaximumcurrent
+JC-FULL-TERM-TOX-3-1,均质材料,Concept,领域术语,term,baseline,False,homogeneousmaterials
+JC-FULL-TERM-IP-3-1,外壳,Concept,领域术语,term,repaired,False,enclosure
+JC-FULL-TERM-IP-3-2,直接接触,Concept,领域术语,term,repaired,False,direct contact
+JC-FULL-TERM-IP-3-3,防护等级,Concept,领域术语,term,repaired,False,degree of protection
+JC-FULL-TERM-IP-3-4,IP 代码,Concept,领域术语,term,repaired,False,IP code|外壳防护等级代码
+JC-FULL-TERM-IP-3-5,危险部件,Concept,领域术语,term,repaired,False,hazardous part
+JC-FULL-TERM-IP-3-5-1,危险带电部分,Concept,领域术语,term,baseline,False,hazardous live part
+JC-FULL-TERM-IP-3-5-2,危险机械部件,Concept,领域术语,term,baseline,False,hazardous mechanical part
+JC-FULL-TERM-IP-3-6,外壳对接近危险部件的防护,Concept,领域术语,term,baseline,False,protection provided by an enclosure against access to hazardous parts
+JC-FULL-TERM-IP-3-7,防止接近危险部件的足够间隙,Concept,领域术语,term,baseline,False,adequate clearance for protection against access to hazardous parts
+JC-FULL-TERM-IP-3-8,触及试具,Concept,领域术语,term,repaired,False,access probe
+JC-FULL-TERM-IP-3-9,物体试具,Concept,领域术语,term,repaired,False,object probe
+JC-FULL-TERM-IP-3-10,外壳开口 (GB/T 4208),Concept,领域术语,term,repaired,False,opening (enclosure)|外壳开口
+JC-FULL-TERM-PINCH-3-1,内部构件,Concept,领域术语,term,baseline,False,interior fittings
+JC-FULL-TERM-PINCH-3-2,车辆型式,Concept,领域术语,term,repaired,False,vehicle type
+JC-FULL-TERM-PINCH-3-3,基准区,Concept,领域术语,term,baseline,False,reference zone
+JC-FULL-TERM-PINCH-3-4,仪表板上下分界线,Concept,领域术语,term,baseline,False,level of the instrument panel
+JC-FULL-TERM-PINCH-3-5,顶盖,Concept,领域术语,term,baseline,False,roof
+JC-FULL-TERM-PINCH-3-6,腰线,Concept,领域术语,term,baseline,False,belt line
+JC-FULL-TERM-PINCH-3-7,敞篷车,Concept,领域术语,term,repaired,False,convertible car
+JC-FULL-TERM-PINCH-3-8,活顶汽车,Concept,领域术语,term,repaired,False,vehicle with opening roof
+JC-FULL-TERM-PINCH-3-9,折叠座椅,Concept,领域术语,term,repaired,False,folding (tip-up) seat
+JC-FULL-TERM-PINCH-3-10,保护系统,Concept,领域术语,term,baseline,False,protective system
+JC-FULL-TERM-PINCH-3-11,保护系统的型式,Concept,领域术语,term,repaired,False,type of a protective system
+JC-FULL-TERM-PINCH-3-12,电动车窗,Concept,领域术语,term,baseline,False,power-operated windows
+JC-FULL-TERM-PINCH-3-13,电动天窗,Concept,领域术语,term,repaired,False,power-operated roof-panel systems
+JC-FULL-TERM-PINCH-3-14,电动隔断系统,Concept,领域术语,term,baseline,False,power-operated partition systems
+JC-FULL-TERM-PINCH-3-15,车窗开口 (GB 11552),Concept,领域术语,term,repaired,False,opening (power-operated window)|车窗开口
+JC-FULL-TERM-PINCH-3-16,钥匙,Concept,领域术语,term,repaired,False,key
+JC-FULL-TERM-PINCH-3-16-1,点火钥匙,Concept,领域术语,term,baseline,False,ignition key
+JC-FULL-TERM-PINCH-3-16-2,电源钥匙,Concept,领域术语,term,baseline,False,power key
+JC-FULL-TERM-PINCH-3-17,气囊,Concept,领域术语,term,baseline,False,airbag
+JC-FULL-TERM-PINCH-3-18,尖棱,Concept,领域术语,term,baseline,False,sharp edge
+JC-FULL-TERM-DRB-gearbox,减速箱,Concept,领域术语,term,baseline,False,齿轮箱
+JC-FULL-TERM-DRB-worm,蜗杆,Concept,领域术语,term,baseline,False,
+JC-FULL-TERM-DRB-wheel,蜗轮,Concept,领域术语,term,baseline,False,斜齿轮
+JC-FULL-TERM-DRB-module,模数,Concept,领域术语,term,baseline,False,m
+JC-FULL-TERM-DRB-lead-angle,导程角,Concept,领域术语,term,baseline,False,γ
+JC-FULL-TERM-DRB-pressure-angle,压力角,Concept,领域术语,term,baseline,False,α
+JC-FULL-TERM-DRB-ratio,传动比,Concept,领域术语,term,baseline,False,i
+JC-FULL-TERM-DRB-reverse,反向自锁,Concept,领域术语,term,baseline,False,自锁
+JC-FULL-TERM-DRB-addendum,齿顶修缘,Concept,领域术语,term,baseline,False,
+JC-FULL-TERM-DRB-pre-stretch,O 形圈预拉伸率,Concept,领域术语,term,baseline,False,y%
+JC-FULL-TERM-DRB-compression,O 形圈压缩率,Concept,领域术语,term,baseline,False,χ%
+JC-FULL-TERM-DRB-nlgi,NLGI 稠度等级,Concept,领域术语,term,baseline,False,NLGI#
+JC-FULL-TERM-DRB-penetration,锥入度,Concept,领域术语,term,baseline,False,
+JC-FULL-TERM-DRB-drop-point,滴点,Concept,领域术语,term,baseline,False,
+JC-FULL-TERM-DRB-oil-separation,油分离,Concept,领域术语,term,baseline,False,钢网分油
+JC-FULL-TERM-DRB-flow-pressure,流动压力,Concept,领域术语,term,baseline,False,

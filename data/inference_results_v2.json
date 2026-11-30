@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "rule_id": "JC-R-SEAL-NBR",
+      "target_id": "JC-PARTREV-SMALL",
+      "target_label": "V28 小 O 环 · Rev 1.5",
+      "outcome": "PASS",
+      "v1_outcome": "PASS (硬编码单图)",
+      "reasoning_path": "JC-PART-SMALL(SealingRing) -> hasPartRevision -> JC-PARTREV-SMALL -> hasMaterialSpecification -> JC-SPEC-SMALL -> specifiesGrade -> JC-MAT-NBR",
+      "note": "完全确认"
+    },
+    {
+      "rule_id": "JC-R-SEAL-NBR",
+      "target_id": "JC-PARTREV-MID",
+      "target_label": "中 O 环 · Rev 1.0 (206126A)",
+      "outcome": "PASS",
+      "v1_outcome": "未覆盖 (V1 硬编码遗漏)",
+      "reasoning_path": "JC-PART-MID(SealingRing) -> hasPartRevision -> JC-PARTREV-MID -> hasMaterialSpecification -> JC-SPEC-MID -> specifiesGrade -> JC-MAT-NBR",
+      "note": "图栏材质一致（系列归属按历史案例候选关联，待BOM终审）"
+    },
+    {
+      "rule_id": "JC-R-GEARBOX-MATERIAL",
+      "target_id": "JC-PARTREV-HOUSING",
+      "target_label": "V28 金属大壳 · Rev 1.7",
+      "outcome": "NOT_APPLICABLE",
+      "v1_outcome": "UNKNOWN (人工备注区分)",
+      "reasoning_path": "JC-PART-HOUSING(V28金属大壳) ≠ JC-PART-GEARBOX-HOUSING(塑料齿轮盒)",
+      "note": "本体实体身份自动消歧，防止误把大壳 BDJ3+ZM 判为违反齿轮盒 PBT+GF30% 规则"
+    },
+    {
+      "rule_id": "JC-R-DYNAMIC-SEAL-RA",
+      "target_id": "JC-FEAT-GEAR-PHI27",
+      "target_label": "V28斜齿轮 Ø27 密封配合面 [缺图占位]",
+      "outcome": "UNKNOWN (缺证阻断)",
+      "v1_outcome": "UNKNOWN",
+      "reasoning_path": "JC-R-DYNAMIC-SEAL-RA --blockedMissingEvidence--> JC-FEAT-GEAR-PHI27",
+      "note": "缺 V28 斜齿轮现行版图纸、装配剖面及 ECN231030004 原件"
+    },
+    {
+      "rule_id": "JC-R-SEAL-FIT",
+      "target_id": "JC-FEAT-GEAR-BORE",
+      "target_label": "V28斜齿轮内孔 (小O环配合位) [缺图占位]",
+      "outcome": "UNKNOWN (缺证阻断)",
+      "v1_outcome": "UNKNOWN",
+      "reasoning_path": "JC-R-SEAL-FIT --blockedMissingEvidence--> JC-FEAT-GEAR-BORE",
+      "note": "缺斜齿轮内孔图纸与沟槽尺寸链，无法计算压缩率上下界"
+    },
+    {
+      "rule_id": "JC-R-HOUSING-LEAK",
+      "target_id": "JC-PARTREV-HOUSING",
+      "target_label": "V28 金属大壳 · Rev 1.7",
+      "outcome": "UNKNOWN (缺证阻断)",
+      "v1_outcome": "UNKNOWN",
+      "reasoning_path": "JC-R-HOUSING-LEAK --blockedMissingEvidence--> JC-PARTREV-HOUSING",
+      "note": "图注5浸水要求已绑定双变体，但缺实物漏气试验记录"
+    },
+    {
+      "rule_id": "JC-R-IP",
+      "target_id": "JC-PARTREV-HOUSING",
+      "target_label": "V28 金属大壳 · Rev 1.7",
+      "outcome": "UNKNOWN (缺证阻断)",
+      "v1_outcome": "UNKNOWN",
+      "reasoning_path": "JC-R-IP --blockedMissingEvidence--> JC-PARTREV-HOUSING",
+      "note": "大壳无冒泡属零件试验，缺整机目标 IP 代码与 GB/T 4208 型式试验报告"
+    },
+    {
+      "rule_id": "JC-R-SUBSTANCES",
+      "target_id": "JC-PARTREV-HOUSING",
+      "target_label": "V28 金属大壳 · Rev 1.7",
+      "outcome": "UNKNOWN (缺证阻断)",
+      "v1_outcome": "UNKNOWN",
+      "reasoning_path": "JC-R-SUBSTANCES --blockedMissingEvidence--> JC-PARTREV-HOUSING",
+      "note": "已提取主材 BDJ3+ZM 及 ≥7μm 镀层线索，缺均质材料分解与 RoHS 检测报告"
+    }
+  ]
+}

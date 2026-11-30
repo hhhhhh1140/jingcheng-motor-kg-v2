@@ -1,0 +1,383 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-11-30T12:39:36+08:00",
+  "checks": [
+    "json_schema_2020_12",
+    "tbox_class_hierarchy_and_domain_range",
+    "zero_duplicate_ids_and_triples",
+    "zero_orphan_entities",
+    "zero_ocr_corrupted_terms",
+    "critical_repaired_chains_and_inference"
+  ],
+  "summary": {
+    "entities": 263,
+    "edges": 373,
+    "terms": 70,
+    "orphans": 0,
+    "edge_origins": {
+      "repaired": 140,
+      "baseline": 187,
+      "enriched": 36,
+      "inferred": 10
+    },
+    "class_counts": {
+      "Project": 1,
+      "ProductFamily": 4,
+      "EnterpriseStandard": 1,
+      "Standard": 4,
+      "StandardVersion": 4,
+      "CustomerRequirement": 4,
+      "Clause": 16,
+      "MaterialGrade": 7,
+      "Housing": 3,
+      "Gear": 2,
+      "SealingRing": 3,
+      "Part": 11,
+      "Assembly": 3,
+      "PartOccurrence": 33,
+      "MaterialSpecification": 12,
+      "Drawing": 3,
+      "DrawingRevision": 3,
+      "Sheet": 3,
+      "PartRevision": 3,
+      "PartVariant": 4,
+      "Annotation": 3,
+      "FeatureOccurrence": 6,
+      "DimensionSpecification": 5,
+      "DimensionalTolerance": 4,
+      "ProcessRequirement": 3,
+      "SurfaceSpecification": 2,
+      "FunctionalRole": 1,
+      "HistoricalCase": 7,
+      "FailureMode": 7,
+      "FailureCause": 7,
+      "Control": 7,
+      "ECN": 6,
+      "ReviewRule": 11,
+      "Concept": 70
+    }
+  },
+  "audit_comparison": {
+    "v1_baseline": {
+      "phase1_entities": 102,
+      "phase1_facts": 94,
+      "phase1_orphan_entities": 10,
+      "full_entities": 72,
+      "full_relationships": 2197,
+      "full_orphan_entities": 10,
+      "total_orphan_entities": 20,
+      "cross_track_shared_ids": 0,
+      "matspec_linked_to_part": 0,
+      "dimspec_linked_to_part_or_feature": 0,
+      "annotations_linked_to_sheet": 0,
+      "part_variants_modeled": 0,
+      "ocr_corrupted_terms": 19,
+      "full_rules_unmapped_ratio": "98.12% (1668/1700)",
+      "auto_verified_real_drawings": 1,
+      "requires_external_v03_dir": true
+    },
+    "v2_optimized": {
+      "unified_total_entities": 263,
+      "core_engineering_entities": 171,
+      "term_entities": 70,
+      "unified_total_edges": 373,
+      "core_engineering_edges": 270,
+      "edge_origin_breakdown": {
+        "repaired": 140,
+        "baseline": 187,
+        "enriched": 36,
+        "inferred": 10
+      },
+      "orphan_entities": 0,
+      "cross_track_unified": true,
+      "matspec_linked_to_part": 23,
+      "dimspec_linked_to_part_or_feature": 5,
+      "annotations_linked_to_sheet": 3,
+      "part_variants_modeled": 4,
+      "ocr_terms_cleaned": 19,
+      "auto_verified_real_drawings": 2,
+      "false_positive_prevented": 1,
+      "self_contained_validation": true
+    },
+    "term_cleaning_log": [
+      {
+        "id": "JC-FULL-TERM-EMC-3-6",
+        "old_label": "输入输出特性",
+        "new_label": "输入输出特性",
+        "old_aliases": [
+          "input",
+          "outputcharacteristics"
+        ],
+        "new_aliases": [
+          "input & output characteristics"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "修复 '&' 被错误拆分成独立别名 ['input', 'outputcharacteristics']"
+      },
+      {
+        "id": "JC-FULL-TERM-EMC-3-9",
+        "old_label": "分钟持续转矩30",
+        "new_label": "30 分钟持续转矩",
+        "old_aliases": [
+          "mincontinuoustorque"
+        ],
+        "new_aliases": [
+          "30 min continuous torque"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "修复数字前缀正则误将 '30' 移到词尾（原 '分钟持续转矩30'）并丢失英文 '30'"
+      },
+      {
+        "id": "JC-FULL-TERM-EMC-3-10",
+        "old_label": "分钟持续功率30",
+        "new_label": "30 分钟持续功率",
+        "old_aliases": [
+          "mincontinuouspower"
+        ],
+        "new_aliases": [
+          "30 min continuous power"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "修复数字前缀正则误将 '30' 移到词尾（原 '分钟持续功率30'）并丢失英文 '30'"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-1",
+        "old_label": "外壳",
+        "new_label": "外壳",
+        "old_aliases": [
+          "enclosure"
+        ],
+        "new_aliases": [
+          "enclosure"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复定义正文中的扫描件 OCR 错别字"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-2",
+        "old_label": "直接接触",
+        "new_label": "直接接触",
+        "old_aliases": [
+          "direct contact"
+        ],
+        "new_aliases": [
+          "direct contact"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复定义正文中的扫描件 OCR 错别字"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-3",
+        "old_label": "防护等级",
+        "new_label": "防护等级",
+        "old_aliases": [
+          "degree protection"
+        ],
+        "new_aliases": [
+          "degree of protection"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "补全英文漏词 'of'（原 'degree protection'）"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-4",
+        "old_label": "术语 3.4",
+        "new_label": "IP 代码",
+        "old_aliases": [
+          "IP code"
+        ],
+        "new_aliases": [
+          "IP code",
+          "外壳防护等级代码"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复中英混排词头识别失败导致的占位符标签（原 '术语 3.4'）"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-5",
+        "old_label": "危險部件",
+        "new_label": "危险部件",
+        "old_aliases": [
+          "hazardous part"
+        ],
+        "new_aliases": [
+          "hazardous part"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复扫描 OCR 繁体错字（原 '危險部件'）"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-8",
+        "old_label": "触及试具",
+        "new_label": "触及试具",
+        "old_aliases": [
+          "access probe"
+        ],
+        "new_aliases": [
+          "access probe"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复定义正文中的扫描件 OCR 错别字"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-9",
+        "old_label": "物体试具",
+        "new_label": "物体试具",
+        "old_aliases": [
+          "object probe"
+        ],
+        "new_aliases": [
+          "object probe"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复定义正文中的扫描件 OCR 错别字"
+      },
+      {
+        "id": "JC-FULL-TERM-IP-3-10",
+        "old_label": "开口",
+        "new_label": "外壳开口 (GB/T 4208)",
+        "old_aliases": [
+          "opening"
+        ],
+        "new_aliases": [
+          "opening (enclosure)",
+          "外壳开口"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "与 GB 11552-2009 '车窗开口' 按标准领域进行同名消歧"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-2",
+        "old_label": "车辆型式",
+        "new_label": "车辆型式",
+        "old_aliases": [
+          "vehicle type"
+        ],
+        "new_aliases": [
+          "vehicle type"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复定义正文中的扫描件 OCR 错别字"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-7",
+        "old_label": "敞蓬车",
+        "new_label": "敞篷车",
+        "old_aliases": [
+          "convertible car"
+        ],
+        "new_aliases": [
+          "convertible car"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复扫描 OCR 错字（原 '敞蓬车'）"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-8",
+        "old_label": "活",
+        "new_label": "活顶汽车",
+        "old_aliases": [
+          "vehicle with opening roof"
+        ],
+        "new_aliases": [
+          "vehicle with opening roof"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复扫描 OCR 将 '顶' 误识为 'T页' 导致的单字截断标签（原 '活'）"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-9",
+        "old_label": "折叠座椅",
+        "new_label": "折叠座椅",
+        "old_aliases": [
+          "folding",
+          "tip-up",
+          "seat"
+        ],
+        "new_aliases": [
+          "folding (tip-up) seat"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "修复括号切分产生的泛化垃圾别名（原 ['folding', 'tip-up', 'seat']）"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-11",
+        "old_label": "保护系统的型式",
+        "new_label": "保护系统的型式",
+        "old_aliases": [
+          "type",
+          "a protective system"
+        ],
+        "new_aliases": [
+          "type of a protective system"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复 OCR 将 'of' 误识为 '忒' 导致的切分垃圾别名（原 ['type', 'a protective system']）"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-13",
+        "old_label": "电动天窗",
+        "new_label": "电动天窗",
+        "old_aliases": [
+          "power-operated roof-panel systems"
+        ],
+        "new_aliases": [
+          "power-operated roof-panel systems"
+        ],
+        "definition_ocr_fixed": true,
+        "reason": "修复定义正文中的扫描件 OCR 错别字"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-15",
+        "old_label": "开口",
+        "new_label": "车窗开口 (GB 11552)",
+        "old_aliases": [
+          "opening"
+        ],
+        "new_aliases": [
+          "opening (power-operated window)",
+          "车窗开口"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "与 GB/T 4208-2017 '外壳开口' 按标准领域进行同名消歧"
+      },
+      {
+        "id": "JC-FULL-TERM-PINCH-3-16",
+        "old_label": "钥匙",
+        "new_label": "钥匙",
+        "old_aliases": [],
+        "new_aliases": [
+          "key"
+        ],
+        "definition_ocr_fixed": false,
+        "reason": "补全遗漏的英文别名 'key'（原 []）"
+      }
+    ],
+    "v1_orphan_ids": {
+      "phase1": [
+        "JC-PROJ-POC",
+        "JC-FAMILY-V28",
+        "JC-FAMILY-V29",
+        "JC-MAT-PBT-GF30",
+        "JC-MAT-EPDM",
+        "JC-SCOPE-V28-SMALL-R15",
+        "JC-REQ-EMC",
+        "JC-REQ-TOX",
+        "JC-REQ-IP",
+        "JC-REQ-PINCH"
+      ],
+      "full": [
+        "JC-FULL-DRB-E-Gearbox",
+        "JC-FULL-DRB-E-GearHousing",
+        "JC-FULL-DRB-E-Worm",
+        "JC-FULL-DRB-E-HelicalGear",
+        "JC-FULL-DRB-E-BearingHolder",
+        "JC-FULL-DRB-E-Buffer",
+        "JC-FULL-DRB-E-Brake",
+        "JC-FULL-DRB-E-Cover",
+        "JC-FULL-DRB-E-SealingRing",
+        "JC-FULL-DRB-E-Membrane"
+      ]
+    }
+  }
+}
